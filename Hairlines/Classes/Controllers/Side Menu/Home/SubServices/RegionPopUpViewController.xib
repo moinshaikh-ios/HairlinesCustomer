@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="RegionPopUpViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="backgroundView" destination="wFw-Ur-CGl" id="gIV-Zg-ju1"/>
+                <outlet property="locationsTableView" destination="U9s-f5-ST4" id="YnW-tw-5OU"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wFw-Ur-CGl">
+                    <rect key="frame" x="0.0" y="267" width="375" height="400"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yB4-xy-spF">
+                            <rect key="frame" x="15" y="340" width="345" height="45"/>
+                            <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="45" id="IT1-pW-FGL"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                            <state key="normal" title="Got it ">
+                                <color key="titleColor" name="BGColor"/>
+                            </state>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="8"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="gotItButtonTapped:" destination="-1" eventType="touchUpInside" id="zTO-5F-vPE"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Service Not Available" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mnc-lK-u04">
+                            <rect key="frame" x="8" y="8" width="359" height="26.5"/>
+                            <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y4O-Wb-8Nf">
+                            <rect key="frame" x="12" y="42.5" width="351" height="76"/>
+                            <string key="text">Sorry! HairLines is currently not operating in this region. Please update your service location.   We are currently operating in these regions.
+</string>
+                            <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="U9s-f5-ST4">
+                            <rect key="frame" x="0.0" y="118.5" width="375" height="211.5"/>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </tableView>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="Y4O-Wb-8Nf" firstAttribute="leading" secondItem="wFw-Ur-CGl" secondAttribute="leading" constant="12" id="5ut-EC-R7s"/>
+                        <constraint firstAttribute="trailing" secondItem="U9s-f5-ST4" secondAttribute="trailing" id="6Pd-Hs-Co1"/>
+                        <constraint firstItem="yB4-xy-spF" firstAttribute="leading" secondItem="wFw-Ur-CGl" secondAttribute="leading" constant="15" id="BRc-jY-TLe"/>
+                        <constraint firstAttribute="bottom" secondItem="yB4-xy-spF" secondAttribute="bottom" constant="15" id="DCR-EV-gmN"/>
+                        <constraint firstAttribute="height" constant="400" id="Djr-2o-Tj9"/>
+                        <constraint firstItem="U9s-f5-ST4" firstAttribute="leading" secondItem="wFw-Ur-CGl" secondAttribute="leading" id="Poh-i3-0MB"/>
+                        <constraint firstAttribute="trailing" secondItem="mnc-lK-u04" secondAttribute="trailing" constant="8" id="SWt-E0-maf"/>
+                        <constraint firstItem="yB4-xy-spF" firstAttribute="top" secondItem="U9s-f5-ST4" secondAttribute="bottom" constant="10" id="Yzt-Qo-wiI"/>
+                        <constraint firstItem="mnc-lK-u04" firstAttribute="top" secondItem="wFw-Ur-CGl" secondAttribute="top" constant="8" id="ecL-ZG-8VV"/>
+                        <constraint firstAttribute="trailing" secondItem="Y4O-Wb-8Nf" secondAttribute="trailing" constant="12" id="lPJ-wK-TUt"/>
+                        <constraint firstAttribute="trailing" secondItem="yB4-xy-spF" secondAttribute="trailing" constant="15" id="nsW-7Y-jGv"/>
+                        <constraint firstItem="mnc-lK-u04" firstAttribute="leading" secondItem="wFw-Ur-CGl" secondAttribute="leading" constant="8" id="pGt-uO-XZl"/>
+                        <constraint firstItem="Y4O-Wb-8Nf" firstAttribute="top" secondItem="mnc-lK-u04" secondAttribute="bottom" constant="8" id="rYC-A3-Zzn"/>
+                        <constraint firstItem="U9s-f5-ST4" firstAttribute="top" secondItem="Y4O-Wb-8Nf" secondAttribute="bottom" id="svF-4z-fzL"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.5" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="wFw-Ur-CGl" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="6gz-JZ-Lb5"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="wFw-Ur-CGl" secondAttribute="bottom" id="DPa-M1-Yfx"/>
+                <constraint firstItem="wFw-Ur-CGl" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="NAA-vD-aCg"/>
+                <constraint firstItem="wFw-Ur-CGl" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="Pba-3I-U6z"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="wFw-Ur-CGl" secondAttribute="trailing" id="rDb-UR-Q0N"/>
+            </constraints>
+            <point key="canvasLocation" x="138.40000000000001" y="88.605697151424295"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="BGColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

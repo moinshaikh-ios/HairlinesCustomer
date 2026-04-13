@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="93" id="KGk-i7-Jjw" customClass="PleaseDescribeTextTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="373" height="90"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="373" height="90"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Please describe work &amp; select your service time." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="g73-YQ-RHm">
+                        <rect key="frame" x="20" y="24" width="333" height="20"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                        <color key="textColor" name="TitleColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Service For" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Oiv-Md-pkr">
+                        <rect key="frame" x="20" y="64" width="71.5" height="17"/>
+                        <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="g73-YQ-RHm" secondAttribute="trailing" constant="20" id="328-I2-N6d"/>
+                    <constraint firstItem="g73-YQ-RHm" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="24" id="Nqc-wh-Cwo"/>
+                    <constraint firstItem="Oiv-Md-pkr" firstAttribute="top" secondItem="g73-YQ-RHm" secondAttribute="bottom" constant="20" id="dEs-Aj-gJR"/>
+                    <constraint firstAttribute="bottom" secondItem="Oiv-Md-pkr" secondAttribute="bottom" constant="9" id="i6t-9V-9lp"/>
+                    <constraint firstItem="g73-YQ-RHm" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="iGb-kj-f6g"/>
+                    <constraint firstItem="Oiv-Md-pkr" firstAttribute="leading" secondItem="g73-YQ-RHm" secondAttribute="leading" id="oyM-ud-WoU"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <point key="canvasLocation" x="170.28985507246378" y="167.07589285714286"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="TitleColor">
+            <color red="0.25098039215686274" green="0.27058823529411763" blue="0.32549019607843138" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

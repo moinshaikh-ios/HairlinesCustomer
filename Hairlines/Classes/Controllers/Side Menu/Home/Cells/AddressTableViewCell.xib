@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="83" id="KGk-i7-Jjw" customClass="AddressTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="83"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="83"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0Mg-tM-Mrk">
+                        <rect key="frame" x="20" y="82" width="300" height="1"/>
+                        <color key="backgroundColor" red="0.8862745098" green="0.8862745098" blue="0.89019607840000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="QyD-im-wHN"/>
+                        </constraints>
+                    </view>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="750" verticalHuggingPriority="750" verticalCompressionResistancePriority="749" image="jobs" translatesAutoresizingMaskIntoConstraints="NO" id="7Mo-pd-Jqa">
+                        <rect key="frame" x="40" y="29" width="25" height="25"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="25" id="90E-tu-7ud"/>
+                            <constraint firstAttribute="width" secondItem="7Mo-pd-Jqa" secondAttribute="height" multiplier="1:1" id="IMe-AM-15u"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="250" text="Home" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RhP-w6-luf">
+                        <rect key="frame" x="85" y="15" width="43" height="6"/>
+                        <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="16"/>
+                        <color key="textColor" systemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="752" text="Jalan Meranti 3, Pekan Batang Kali, Selangor House no 120, Street 12" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cDR-xW-nZH">
+                        <rect key="frame" x="85" y="25" width="219" height="49"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                        <color key="textColor" name="DescriptionTextLight"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MXl-ly-Ehi">
+                        <rect key="frame" x="275" y="-2" width="30" height="25"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="25" id="FcF-Vg-SKx"/>
+                            <constraint firstAttribute="width" constant="30" id="YHG-QG-TBO"/>
+                        </constraints>
+                        <state key="normal" image="icon_edit"/>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="MXl-ly-Ehi" secondAttribute="trailing" constant="15" id="3Wp-3i-DoR"/>
+                    <constraint firstAttribute="trailing" secondItem="cDR-xW-nZH" secondAttribute="trailing" constant="16" id="6Ad-K4-eDB"/>
+                    <constraint firstItem="RhP-w6-luf" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="topMargin" constant="4" id="Dhr-kD-Fg8"/>
+                    <constraint firstItem="cDR-xW-nZH" firstAttribute="leading" secondItem="RhP-w6-luf" secondAttribute="leading" id="KPu-fX-1w4"/>
+                    <constraint firstItem="0Mg-tM-Mrk" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="L2C-8W-rg5"/>
+                    <constraint firstAttribute="bottom" secondItem="0Mg-tM-Mrk" secondAttribute="bottom" id="UKL-Nv-GJQ"/>
+                    <constraint firstItem="MXl-ly-Ehi" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="RhP-w6-luf" secondAttribute="trailing" constant="8" id="WVp-eh-g5d"/>
+                    <constraint firstItem="7Mo-pd-Jqa" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="40" id="ZHu-Tu-Agq"/>
+                    <constraint firstItem="RhP-w6-luf" firstAttribute="leading" secondItem="7Mo-pd-Jqa" secondAttribute="trailing" constant="20" id="fhW-v4-BAp"/>
+                    <constraint firstItem="7Mo-pd-Jqa" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="lII-Lj-Eop"/>
+                    <constraint firstItem="cDR-xW-nZH" firstAttribute="top" secondItem="MXl-ly-Ehi" secondAttribute="bottom" constant="2" id="nqB-go-Cz7"/>
+                    <constraint firstAttribute="trailing" secondItem="0Mg-tM-Mrk" secondAttribute="trailing" id="pag-gD-9LG"/>
+                    <constraint firstItem="0Mg-tM-Mrk" firstAttribute="top" relation="greaterThanOrEqual" secondItem="cDR-xW-nZH" secondAttribute="bottom" constant="8" id="tnA-g9-zu3"/>
+                    <constraint firstItem="cDR-xW-nZH" firstAttribute="top" secondItem="RhP-w6-luf" secondAttribute="bottom" constant="4" id="wXS-CJ-31J"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="addressDetailLabel" destination="cDR-xW-nZH" id="vnP-IJ-qZJ"/>
+                <outlet property="addressTitleLabel" destination="RhP-w6-luf" id="hYp-0s-4dg"/>
+                <outlet property="editHomeWorkButton" destination="MXl-ly-Ehi" id="SZC-Gg-yVo"/>
+                <outlet property="iconImageView" destination="7Mo-pd-Jqa" id="g0Z-wa-c3C"/>
+            </connections>
+            <point key="canvasLocation" x="34" y="73.5"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="icon_edit" width="24" height="24"/>
+        <image name="jobs" width="18" height="18"/>
+        <namedColor name="DescriptionTextLight">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="darkTextColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

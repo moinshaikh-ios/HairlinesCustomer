@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TermsConditionViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="continueButton" destination="Cks-aX-Z4g" id="2rz-A2-j4J"/>
+                <outlet property="tableVIew" destination="JPB-nL-ewc" id="AFl-lj-DqZ"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6fi-Vg-pxn">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="0.0"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" id="im9-sE-559"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="JPB-nL-ewc">
+                    <rect key="frame" x="0.0" y="40" width="375" height="538"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="PU1-5J-k2N"/>
+                        <outlet property="delegate" destination="-1" id="OlA-TP-x4I"/>
+                    </connections>
+                </tableView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Cks-aX-Z4g" customClass="TradesMenButton" customModule="HairLines" customModuleProvider="target">
+                    <rect key="frame" x="15" y="597" width="345" height="50"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="KPq-3B-AKP"/>
+                    </constraints>
+                    <state key="normal" title="Agree"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="continueButtonTapped:" destination="-1" eventType="touchUpInside" id="IVf-Mh-xe0"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="Cks-aX-Z4g" firstAttribute="top" secondItem="JPB-nL-ewc" secondAttribute="bottom" constant="19" id="AOd-0D-cJF"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="Cks-aX-Z4g" secondAttribute="bottom" constant="20" id="DPg-Iw-4Eo"/>
+                <constraint firstItem="Cks-aX-Z4g" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="15" id="Dvw-SC-EoH"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Cks-aX-Z4g" secondAttribute="trailing" constant="15" id="EWY-BF-Dd8"/>
+                <constraint firstItem="JPB-nL-ewc" firstAttribute="top" secondItem="6fi-Vg-pxn" secondAttribute="bottom" constant="40" id="Znh-6W-jlY"/>
+                <constraint firstItem="6fi-Vg-pxn" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="fKZ-RY-bQB"/>
+                <constraint firstItem="6fi-Vg-pxn" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="fP2-iT-7qe"/>
+                <constraint firstItem="JPB-nL-ewc" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="nx6-uA-fYP"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="JPB-nL-ewc" secondAttribute="trailing" id="vrn-ep-HSn"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="6fi-Vg-pxn" secondAttribute="trailing" id="xkA-hF-352"/>
+            </constraints>
+            <point key="canvasLocation" x="138.40000000000001" y="154.27286356821591"/>
+        </view>
+    </objects>
+</document>

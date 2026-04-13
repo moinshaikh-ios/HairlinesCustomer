@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MyProfileViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="tableView" destination="dpA-vk-nRp" id="4yU-NN-G0L"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="WlN-oO-5rJ">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="0.0"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" id="1t7-Is-NlA"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="dpA-vk-nRp">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="606"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="O3B-7c-h5o"/>
+                        <outlet property="delegate" destination="-1" id="3N3-cd-MMq"/>
+                    </connections>
+                </tableView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ak4-kf-2dc">
+                    <rect key="frame" x="20" y="614" width="335" height="45"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="45" id="cmO-vh-Fsg"/>
+                    </constraints>
+                    <state key="normal" title="DELETE">
+                        <color key="titleColor" red="1" green="0.23137254900000001" blue="0.18823529410000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="8"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                            <real key="value" value="1"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                            <color key="value" red="1" green="0.23137254900000001" blue="0.18823529410000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="deleteAccount:" destination="-1" eventType="touchUpInside" id="SS5-9J-aOR"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="ak4-kf-2dc" firstAttribute="top" secondItem="dpA-vk-nRp" secondAttribute="bottom" constant="8" id="EMl-Cs-IdJ"/>
+                <constraint firstItem="ak4-kf-2dc" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="Fmi-Kl-yfY"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="ak4-kf-2dc" secondAttribute="bottom" constant="8" id="PHo-gS-MXo"/>
+                <constraint firstItem="WlN-oO-5rJ" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="bJt-gr-tKx"/>
+                <constraint firstItem="dpA-vk-nRp" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="gVy-yC-NP0"/>
+                <constraint firstItem="dpA-vk-nRp" firstAttribute="top" secondItem="WlN-oO-5rJ" secondAttribute="bottom" id="gpa-o6-VCf"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="ak4-kf-2dc" secondAttribute="trailing" constant="20" id="kji-yb-PTV"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="WlN-oO-5rJ" secondAttribute="trailing" id="thf-wU-KU1"/>
+                <constraint firstItem="WlN-oO-5rJ" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="vaw-eX-Nor"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="dpA-vk-nRp" secondAttribute="trailing" id="xOE-K9-dgH"/>
+            </constraints>
+            <point key="canvasLocation" x="140" y="102.99850074962519"/>
+        </view>
+    </objects>
+</document>

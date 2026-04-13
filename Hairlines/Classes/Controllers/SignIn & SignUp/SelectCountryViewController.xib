@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="SelectCountryViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="tableView" destination="xJG-w9-Jlg" id="NuJ-yE-zGn"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="97D-3a-QdZ">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="0.0"/>
+                    <color key="backgroundColor" red="0.88627450980392153" green="0.88627450980392153" blue="0.8901960784313725" alpha="0.5" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" id="7ar-4h-frX"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="xJG-w9-Jlg">
+                    <rect key="frame" x="0.0" y="8" width="375" height="659"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="E3O-hq-9en"/>
+                        <outlet property="delegate" destination="-1" id="Khe-ws-24S"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="97D-3a-QdZ" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="2jF-GA-tJP"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="xJG-w9-Jlg" secondAttribute="bottom" id="6Qy-OF-lxR"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="97D-3a-QdZ" secondAttribute="trailing" id="DeH-4Z-FL3"/>
+                <constraint firstItem="xJG-w9-Jlg" firstAttribute="top" secondItem="97D-3a-QdZ" secondAttribute="bottom" constant="8" id="Wzo-VS-OUR"/>
+                <constraint firstItem="97D-3a-QdZ" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="h1X-46-dkO"/>
+                <constraint firstItem="xJG-w9-Jlg" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="uxs-Av-m6u"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="xJG-w9-Jlg" secondAttribute="trailing" id="v0h-qe-wjp"/>
+            </constraints>
+            <point key="canvasLocation" x="140" y="100"/>
+        </view>
+    </objects>
+</document>

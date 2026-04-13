@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ServicesViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="tableView" destination="jIl-yv-L3l" id="jue-pJ-BIs"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="LmN-pa-GWc">
+                    <rect key="frame" x="0.0" y="44" width="414" height="0.0"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" id="GGi-a3-Iw4"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="jIl-yv-L3l">
+                    <rect key="frame" x="0.0" y="52" width="414" height="810"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="UDb-fB-hIx"/>
+                        <outlet property="delegate" destination="-1" id="BVh-bb-ZNV"/>
+                        <outlet property="prefetchDataSource" destination="-1" id="9Nt-He-rvK"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+            <constraints>
+                <constraint firstItem="LmN-pa-GWc" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="Asx-jZ-kPK"/>
+                <constraint firstItem="jIl-yv-L3l" firstAttribute="top" secondItem="LmN-pa-GWc" secondAttribute="bottom" constant="8" id="FMP-v2-ZSW"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="jIl-yv-L3l" secondAttribute="trailing" id="Ock-IF-jYv"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="LmN-pa-GWc" secondAttribute="trailing" id="Y4n-PX-OXP"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="jIl-yv-L3l" secondAttribute="bottom" id="dax-fR-CTv"/>
+                <constraint firstItem="LmN-pa-GWc" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="lFP-fv-Qfa"/>
+                <constraint firstItem="jIl-yv-L3l" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="tcc-cb-wTm"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <point key="canvasLocation" x="131.8840579710145" y="105.80357142857143"/>
+        </view>
+    </objects>
+</document>

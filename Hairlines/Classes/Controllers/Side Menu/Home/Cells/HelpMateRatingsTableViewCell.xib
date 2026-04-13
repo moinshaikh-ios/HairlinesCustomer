@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="130" id="KGk-i7-Jjw" customClass="HelpMateRatingsTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="130"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="130"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icon_default_image" translatesAutoresizingMaskIntoConstraints="NO" id="cmt-EP-03c">
+                        <rect key="frame" x="20" y="10" width="50" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="OgV-DM-bcC"/>
+                            <constraint firstAttribute="width" constant="50" id="dwg-2t-8Fb"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isCirculer" value="YES"/>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" name="DescriptionTextLight"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="John Wick" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="98H-kt-0if">
+                        <rect key="frame" x="80" y="15" width="75" height="19"/>
+                        <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="16"/>
+                        <color key="textColor" systemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="249" text="This is just some dummy rating. At the moment we do not have ratings." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="f5k-IY-yhH">
+                        <rect key="frame" x="20" y="75" width="280" height="41.5"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="12"/>
+                        <color key="textColor" name="DescriptionTextLight"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0.0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BN5-h0-ZK1">
+                        <rect key="frame" x="175" y="45" width="17" height="14"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="12"/>
+                        <color key="textColor" name="DescriptionTextLight"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view userInteractionEnabled="NO" contentMode="center" translatesAutoresizingMaskIntoConstraints="NO" id="IaB-hh-RAZ" customClass="CosmosView" customModule="Cosmos">
+                        <rect key="frame" x="80" y="44" width="80" height="16"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="80" id="48X-Dm-JJ2"/>
+                            <constraint firstAttribute="height" constant="16" id="cI6-ry-nOe"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="totalStars">
+                                <integer key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="rating">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="emptyBorderWidth">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="starSize">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="image" keyPath="filledImage" value="icon_rating"/>
+                            <userDefinedRuntimeAttribute type="image" keyPath="emptyImage" value="icon_rating_inactive"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="cmt-EP-03c" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="5dN-1q-6qW"/>
+                    <constraint firstItem="IaB-hh-RAZ" firstAttribute="top" secondItem="98H-kt-0if" secondAttribute="bottom" constant="10" id="A6o-2w-6XI"/>
+                    <constraint firstItem="BN5-h0-ZK1" firstAttribute="leading" secondItem="IaB-hh-RAZ" secondAttribute="trailing" constant="15" id="FOr-VD-ept"/>
+                    <constraint firstItem="f5k-IY-yhH" firstAttribute="leading" secondItem="cmt-EP-03c" secondAttribute="leading" id="Kmf-s9-3NH"/>
+                    <constraint firstItem="IaB-hh-RAZ" firstAttribute="leading" secondItem="98H-kt-0if" secondAttribute="leading" id="LD4-st-x0i"/>
+                    <constraint firstItem="BN5-h0-ZK1" firstAttribute="centerY" secondItem="IaB-hh-RAZ" secondAttribute="centerY" id="WTH-An-P25"/>
+                    <constraint firstItem="f5k-IY-yhH" firstAttribute="top" secondItem="IaB-hh-RAZ" secondAttribute="bottom" constant="15" id="bVS-b4-iXZ"/>
+                    <constraint firstItem="98H-kt-0if" firstAttribute="leading" secondItem="cmt-EP-03c" secondAttribute="trailing" constant="10" id="bf9-MU-5pM"/>
+                    <constraint firstItem="98H-kt-0if" firstAttribute="top" secondItem="cmt-EP-03c" secondAttribute="top" constant="5" id="l9R-Sp-0Td"/>
+                    <constraint firstAttribute="trailing" secondItem="f5k-IY-yhH" secondAttribute="trailing" constant="20" id="oyZ-vD-AM3"/>
+                    <constraint firstItem="cmt-EP-03c" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="pCQ-nV-Y4o"/>
+                    <constraint firstAttribute="bottom" secondItem="f5k-IY-yhH" secondAttribute="bottom" constant="13.5" id="plr-Zl-0Cf"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="profileImageView" destination="cmt-EP-03c" id="PLU-t0-TGo"/>
+                <outlet property="ratingLabel" destination="BN5-h0-ZK1" id="ZaU-U9-vDX"/>
+                <outlet property="ratingView" destination="IaB-hh-RAZ" id="Ng2-C1-rjj"/>
+                <outlet property="reviewLabel" destination="f5k-IY-yhH" id="aXP-9z-sSD"/>
+                <outlet property="userNameLabel" destination="98H-kt-0if" id="XDA-sz-H1J"/>
+            </connections>
+            <point key="canvasLocation" x="26" y="129"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="IaB-hh-RAZ">
+            <size key="intrinsicContentSize" width="80" height="12"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="icon_default_image" width="72" height="72"/>
+        <image name="icon_rating" width="14" height="14"/>
+        <image name="icon_rating_inactive" width="14" height="14"/>
+        <namedColor name="DescriptionTextLight">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="darkTextColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

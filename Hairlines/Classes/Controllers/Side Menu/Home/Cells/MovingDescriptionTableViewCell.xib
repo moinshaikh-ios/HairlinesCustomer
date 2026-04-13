@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="proxima_nova_reg.ttf">
+            <string>ProximaNova-Regular</string>
+        </array>
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="259" id="KGk-i7-Jjw" customClass="MovingDescriptionTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="401" height="219"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="401" height="219"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" verticalHuggingPriority="251" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="Ibg-CW-zRb" customClass="VTUITextView" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="20" y="53.5" width="361" height="125.5"/>
+                        <color key="backgroundColor" name="TextFieldColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="125.5" id="xlN-QW-RMs"/>
+                        </constraints>
+                        <inset key="scrollIndicatorInsets" minX="10" minY="10" maxX="0.0" maxY="0.0"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Describe the service you want (Optional)"/>
+                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <integer key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </textView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Appointment Description" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8g4-Mf-c8U">
+                        <rect key="frame" x="20" y="17.5" width="158" height="17"/>
+                        <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                        <color key="textColor" systemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0/200" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YZf-la-Of3">
+                        <rect key="frame" x="343" y="162" width="33" height="12"/>
+                        <fontDescription key="fontDescription" name="ProximaNova-Regular" family="Proxima Nova" pointSize="12"/>
+                        <color key="textColor" name="button secondry"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="Ibg-CW-zRb" secondAttribute="trailing" constant="20" id="30J-uM-yBU"/>
+                    <constraint firstItem="YZf-la-Of3" firstAttribute="bottom" secondItem="Ibg-CW-zRb" secondAttribute="bottom" constant="-5" id="7Rw-ls-6aG"/>
+                    <constraint firstItem="8g4-Mf-c8U" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="17.5" id="9XU-vO-lZ1"/>
+                    <constraint firstItem="Ibg-CW-zRb" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="Tnx-tJ-ghc"/>
+                    <constraint firstItem="YZf-la-Of3" firstAttribute="trailing" secondItem="Ibg-CW-zRb" secondAttribute="trailing" constant="-5" id="jcp-WV-VEz"/>
+                    <constraint firstItem="Ibg-CW-zRb" firstAttribute="top" secondItem="8g4-Mf-c8U" secondAttribute="bottom" constant="19" id="nme-ma-WZw"/>
+                    <constraint firstItem="8g4-Mf-c8U" firstAttribute="leading" secondItem="Ibg-CW-zRb" secondAttribute="leading" id="ujS-hk-EcD"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="Ibg-CW-zRb" secondAttribute="bottom" constant="4" id="wUX-oI-Eei"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="descriptionTextView" destination="Ibg-CW-zRb" id="5n7-oI-25V"/>
+                <outlet property="textCountLabel" destination="YZf-la-Of3" id="3c2-Ac-ern"/>
+            </connections>
+            <point key="canvasLocation" x="-58" y="108"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="TextFieldColor">
+            <color red="0.94509803921568625" green="0.94509803921568625" blue="0.94509803921568625" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="button secondry">
+            <color red="0.33700001239776611" green="0.3529999852180481" blue="0.44299998879432678" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="darkTextColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="AllRAtingsViewController" customModule="TradesMen" customModuleProvider="target">
+            <connections>
+                <outlet property="tableView" destination="dJt-p9-haP" id="I4G-Wd-MoQ"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EAy-MM-kYu">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="0.0"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" id="o3g-1s-VAg"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="dJt-p9-haP">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <color key="sectionIndexBackgroundColor" name="Bg Color"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="kjV-9h-dDl"/>
+                        <outlet property="delegate" destination="-1" id="Pku-JL-hGw"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <color key="backgroundColor" name="Bg Color"/>
+            <constraints>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="EAy-MM-kYu" secondAttribute="trailing" id="78Z-SH-bTy"/>
+                <constraint firstItem="EAy-MM-kYu" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="MPe-2C-Lgl"/>
+                <constraint firstItem="dJt-p9-haP" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="UFg-So-7fX"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="dJt-p9-haP" secondAttribute="bottom" id="fE1-ye-uoj"/>
+                <constraint firstItem="dJt-p9-haP" firstAttribute="top" secondItem="EAy-MM-kYu" secondAttribute="bottom" id="hi6-R4-gWI"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="dJt-p9-haP" secondAttribute="trailing" id="ltK-hu-tzX"/>
+                <constraint firstItem="EAy-MM-kYu" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="w3d-eN-R8d"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="Bg Color">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

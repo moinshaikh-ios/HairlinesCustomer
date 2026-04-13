@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="FacilitiesViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="addView" destination="iKz-Sb-mzg" id="emz-N2-SjD"/>
+                <outlet property="bottomSheetHeightConstraint" destination="ehi-5p-Fdb" id="r3F-7i-aVT"/>
+                <outlet property="bottomSheetView" destination="q5U-SC-1Wf" id="L5w-3S-PbV"/>
+                <outlet property="submitButton" destination="ZpJ-vU-00t" id="Fmg-Ku-HfK"/>
+                <outlet property="submitView" destination="Opc-25-27u" id="UMo-nI-2dO"/>
+                <outlet property="tableView" destination="1UJ-3c-4EV" id="QHO-ha-Ges"/>
+                <outlet property="tableViewTopConstraint" destination="JMb-cW-ERr" id="0Hr-7y-su8"/>
+                <outlet property="textFieldView" destination="vuA-HR-6GI" id="A93-h3-agY"/>
+                <outlet property="toolTextField" destination="SZl-mB-p8j" id="Tmf-ft-RZB"/>
+                <outlet property="topConstraint" destination="85I-T7-HkY" id="dbP-NJ-BDc"/>
+                <outlet property="view" destination="t8j-iZ-fKk" id="2nn-AB-YIF"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="t8j-iZ-fKk">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="q5U-SC-1Wf">
+                    <rect key="frame" x="0.0" y="437" width="414" height="459"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Facilities" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HMg-xB-Fib">
+                            <rect key="frame" x="16" y="44" width="78" height="23.5"/>
+                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="20"/>
+                            <color key="textColor" name="Button Text Color"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Create a list of facilities available at your location" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sbq-YF-ogz">
+                            <rect key="frame" x="16" y="75.5" width="348" height="19"/>
+                            <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                            <color key="textColor" name="Button Text Color"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3OJ-C7-Frc">
+                            <rect key="frame" x="172" y="10" width="70" height="5"/>
+                            <color key="backgroundColor" name="Description Text Dark Color"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="70" id="Idv-QO-MD9"/>
+                                <constraint firstAttribute="height" constant="5" id="gcs-2w-QFn"/>
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="isCirculer" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                        </view>
+                        <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="1UJ-3c-4EV">
+                            <rect key="frame" x="0.0" y="110.5" width="414" height="190.5"/>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <connections>
+                                <outlet property="dataSource" destination="-1" id="qci-z4-3TJ"/>
+                                <outlet property="delegate" destination="-1" id="sjT-6U-pz0"/>
+                            </connections>
+                        </tableView>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="VMh-Ad-Cne">
+                            <rect key="frame" x="20" y="301" width="374" height="118"/>
+                            <subviews>
+                                <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iKz-Sb-mzg">
+                                    <rect key="frame" x="0.0" y="0.0" width="374" height="45"/>
+                                    <subviews>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vuA-HR-6GI">
+                                            <rect key="frame" x="0.0" y="0.0" width="264" height="45"/>
+                                            <subviews>
+                                                <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Enter facility" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="SZl-mB-p8j">
+                                                    <rect key="frame" x="8" y="0.0" width="256" height="45"/>
+                                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="textColor" name="Button Text Color"/>
+                                                    <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                                                    <textInputTraits key="textInputTraits"/>
+                                                </textField>
+                                            </subviews>
+                                            <color key="backgroundColor" name="Bg Color"/>
+                                            <constraints>
+                                                <constraint firstAttribute="bottom" secondItem="SZl-mB-p8j" secondAttribute="bottom" id="DLe-tD-Gqy"/>
+                                                <constraint firstItem="SZl-mB-p8j" firstAttribute="leading" secondItem="vuA-HR-6GI" secondAttribute="leading" constant="8" id="ji1-PO-SEn"/>
+                                                <constraint firstItem="SZl-mB-p8j" firstAttribute="top" secondItem="vuA-HR-6GI" secondAttribute="top" id="rBO-L4-QqT"/>
+                                                <constraint firstAttribute="trailing" secondItem="SZl-mB-p8j" secondAttribute="trailing" id="yJl-2n-Dds"/>
+                                            </constraints>
+                                        </view>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="myJ-dg-Yxs" customClass="TradesMenButton" customModule="HairLines" customModuleProvider="target">
+                                            <rect key="frame" x="274" y="0.0" width="100" height="45"/>
+                                            <color key="backgroundColor" name="Button Primary Color"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="45" id="8Ip-6p-5d9"/>
+                                                <constraint firstAttribute="width" constant="100" id="T1w-hg-mwK"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                                            <state key="normal" title="SAVE">
+                                                <color key="titleColor" name="Button Text Color"/>
+                                            </state>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                                            </userDefinedRuntimeAttributes>
+                                            <connections>
+                                                <action selector="saveButtonTapped:" destination="-1" eventType="touchUpInside" id="8hM-Jb-1l5"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="bottom" secondItem="myJ-dg-Yxs" secondAttribute="bottom" id="7Sf-BW-CZq"/>
+                                        <constraint firstItem="myJ-dg-Yxs" firstAttribute="leading" secondItem="vuA-HR-6GI" secondAttribute="trailing" constant="10" id="Hdp-pI-f4B"/>
+                                        <constraint firstItem="vuA-HR-6GI" firstAttribute="bottom" secondItem="myJ-dg-Yxs" secondAttribute="bottom" id="OK4-4G-A5s"/>
+                                        <constraint firstItem="vuA-HR-6GI" firstAttribute="leading" secondItem="iKz-Sb-mzg" secondAttribute="leading" id="SOT-SO-oOQ"/>
+                                        <constraint firstItem="vuA-HR-6GI" firstAttribute="top" secondItem="myJ-dg-Yxs" secondAttribute="top" id="mkN-S4-bVd"/>
+                                        <constraint firstItem="myJ-dg-Yxs" firstAttribute="top" secondItem="iKz-Sb-mzg" secondAttribute="top" id="pFM-5E-lTE"/>
+                                        <constraint firstAttribute="trailing" secondItem="myJ-dg-Yxs" secondAttribute="trailing" id="uhO-aQ-X2a"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Opc-25-27u">
+                                    <rect key="frame" x="0.0" y="0.0" width="374" height="118"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZpJ-vU-00t" customClass="TradesMenButton" customModule="HairLines" customModuleProvider="target">
+                                            <rect key="frame" x="0.0" y="74" width="374" height="44"/>
+                                            <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="44" id="0CO-Gg-ktX"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                                            <state key="normal" title="SUBMIT">
+                                                <color key="titleColor" name="BGColor"/>
+                                            </state>
+                                            <connections>
+                                                <action selector="submitButtonTapped:" destination="-1" eventType="touchUpInside" id="MDe-4E-ich"/>
+                                            </connections>
+                                        </button>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="AJg-Zu-aO0">
+                                            <rect key="frame" x="0.0" y="10" width="374" height="44"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="44" id="dZf-u9-Mt6"/>
+                                            </constraints>
+                                            <state key="normal">
+                                                <attributedString key="attributedTitle">
+                                                    <fragment content="ADD MORE">
+                                                        <attributes>
+                                                            <color key="NSColor" red="0.13333333333333333" green="0.1764705882352941" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <font key="NSFont" size="14" name="UberMove-Medium"/>
+                                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                            <integer key="NSUnderline" value="1"/>
+                                                        </attributes>
+                                                    </fragment>
+                                                </attributedString>
+                                            </state>
+                                            <connections>
+                                                <action selector="addMoreButtonTapped:" destination="-1" eventType="touchUpInside" id="6yL-a8-ehT"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstItem="AJg-Zu-aO0" firstAttribute="top" secondItem="Opc-25-27u" secondAttribute="top" constant="10" id="360-XK-qVu"/>
+                                        <constraint firstAttribute="trailing" secondItem="ZpJ-vU-00t" secondAttribute="trailing" id="Tv2-gA-gdC"/>
+                                        <constraint firstAttribute="trailing" secondItem="AJg-Zu-aO0" secondAttribute="trailing" id="ZLD-ge-26t"/>
+                                        <constraint firstItem="ZpJ-vU-00t" firstAttribute="leading" secondItem="Opc-25-27u" secondAttribute="leading" id="jF1-gY-vCA"/>
+                                        <constraint firstItem="AJg-Zu-aO0" firstAttribute="leading" secondItem="Opc-25-27u" secondAttribute="leading" id="nsM-Fb-byg"/>
+                                        <constraint firstAttribute="bottom" secondItem="ZpJ-vU-00t" secondAttribute="bottom" id="uFq-yd-7Vs"/>
+                                        <constraint firstItem="ZpJ-vU-00t" firstAttribute="top" secondItem="AJg-Zu-aO0" secondAttribute="bottom" constant="20" id="z7h-tT-Avw"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="Spp-VF-XoI"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="1UJ-3c-4EV" secondAttribute="trailing" id="0Xe-Rw-DzR"/>
+                        <constraint firstItem="Spp-VF-XoI" firstAttribute="trailing" secondItem="VMh-Ad-Cne" secondAttribute="trailing" constant="20" id="Cqc-ZX-U7k"/>
+                        <constraint firstItem="1UJ-3c-4EV" firstAttribute="top" secondItem="Spp-VF-XoI" secondAttribute="top" constant="110.5" id="JMb-cW-ERr"/>
+                        <constraint firstAttribute="bottom" secondItem="VMh-Ad-Cne" secondAttribute="bottom" constant="40" id="UsK-Ee-U4f"/>
+                        <constraint firstItem="3OJ-C7-Frc" firstAttribute="top" secondItem="q5U-SC-1Wf" secondAttribute="top" constant="10" id="Wkc-ZE-zGC"/>
+                        <constraint firstItem="VMh-Ad-Cne" firstAttribute="leading" secondItem="Spp-VF-XoI" secondAttribute="leading" constant="20" id="YH9-ob-FBN"/>
+                        <constraint firstItem="HMg-xB-Fib" firstAttribute="top" secondItem="q5U-SC-1Wf" secondAttribute="top" constant="44" id="aYJ-Ii-Ozz"/>
+                        <constraint firstItem="1UJ-3c-4EV" firstAttribute="leading" secondItem="q5U-SC-1Wf" secondAttribute="leading" id="cJH-Td-tSw"/>
+                        <constraint firstAttribute="height" priority="750" constant="459" id="ehi-5p-Fdb"/>
+                        <constraint firstItem="Sbq-YF-ogz" firstAttribute="leading" secondItem="HMg-xB-Fib" secondAttribute="leading" id="mDP-Fg-qN9"/>
+                        <constraint firstItem="HMg-xB-Fib" firstAttribute="leading" secondItem="q5U-SC-1Wf" secondAttribute="leading" constant="16" id="p6A-FG-34d"/>
+                        <constraint firstItem="3OJ-C7-Frc" firstAttribute="centerX" secondItem="q5U-SC-1Wf" secondAttribute="centerX" id="qes-u1-Luu"/>
+                        <constraint firstItem="Sbq-YF-ogz" firstAttribute="top" secondItem="HMg-xB-Fib" secondAttribute="bottom" constant="8" id="s3K-5c-H3C"/>
+                        <constraint firstItem="VMh-Ad-Cne" firstAttribute="top" secondItem="1UJ-3c-4EV" secondAttribute="bottom" id="zGH-2S-2G7"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="pXt-ov-0Jo"/>
+            <color key="backgroundColor" white="0.0" alpha="0.4668771404" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="q5U-SC-1Wf" firstAttribute="top" secondItem="t8j-iZ-fKk" secondAttribute="top" id="85I-T7-HkY"/>
+                <constraint firstItem="q5U-SC-1Wf" firstAttribute="trailing" secondItem="t8j-iZ-fKk" secondAttribute="trailing" id="J6B-PF-REn"/>
+                <constraint firstItem="q5U-SC-1Wf" firstAttribute="bottom" secondItem="t8j-iZ-fKk" secondAttribute="bottom" id="Pzr-Wm-pZi"/>
+                <constraint firstItem="q5U-SC-1Wf" firstAttribute="leading" secondItem="t8j-iZ-fKk" secondAttribute="leading" id="RxD-Pf-hTO"/>
+            </constraints>
+            <variation key="default">
+                <mask key="constraints">
+                    <exclude reference="85I-T7-HkY"/>
+                </mask>
+            </variation>
+            <point key="canvasLocation" x="33.333333333333336" y="52.901785714285715"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="BGColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Bg Color">
+            <color red="0.92549019607843142" green="0.92549019607843142" blue="0.92549019607843142" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Button Primary Color">
+            <color red="0.99607843137254903" green="0.84313725490196079" blue="0.0" alpha="0.93599998950958252" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Button Text Color">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Description Text Dark Color">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

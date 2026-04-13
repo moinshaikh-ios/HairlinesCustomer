@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="WorkerProfileViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="referenceImagePreview" destination="t14-Cx-JAm" id="Fdn-mZ-KJi"/>
+                <outlet property="referenceImageView" destination="CXb-rp-h9M" id="fru-Wk-gxu"/>
+                <outlet property="tableView" destination="FPH-Kv-nSd" id="6RU-Hc-xLz"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dwC-Ec-I6e">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="0.0"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" id="54A-h4-Iby"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" allowsSelection="NO" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="FPH-Kv-nSd">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="589"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="ju3-hK-SnM"/>
+                        <outlet property="delegate" destination="-1" id="LvI-cA-lKb"/>
+                    </connections>
+                </tableView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="H5K-Ou-zHb">
+                    <rect key="frame" x="20" y="597" width="335" height="50"/>
+                    <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="hkl-3T-fqX"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                    <state key="normal" title="SELECT">
+                        <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="selectWorkerButtonTapped:" destination="-1" eventType="touchUpInside" id="bTF-1c-3MD"/>
+                    </connections>
+                </button>
+                <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="t14-Cx-JAm">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="CXb-rp-h9M">
+                            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        </imageView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="y4D-1C-xyw">
+                            <rect key="frame" x="335" y="16" width="24" height="24"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="24" id="JSh-eW-ysq"/>
+                                <constraint firstAttribute="height" constant="24" id="any-n6-Ys0"/>
+                            </constraints>
+                            <state key="normal" title="Button" image="btn_cancel"/>
+                            <connections>
+                                <action selector="referenceImageCrossButtonTapped:" destination="-1" eventType="touchUpInside" id="Bu4-VV-R75"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="CXb-rp-h9M" secondAttribute="trailing" id="8Sy-Ek-IK0"/>
+                        <constraint firstItem="CXb-rp-h9M" firstAttribute="top" secondItem="t14-Cx-JAm" secondAttribute="top" id="Iqb-za-eoV"/>
+                        <constraint firstItem="y4D-1C-xyw" firstAttribute="top" secondItem="t14-Cx-JAm" secondAttribute="top" constant="16" id="Mep-PS-SgE"/>
+                        <constraint firstItem="CXb-rp-h9M" firstAttribute="leading" secondItem="t14-Cx-JAm" secondAttribute="leading" id="VQx-4m-aiQ"/>
+                        <constraint firstAttribute="bottom" secondItem="CXb-rp-h9M" secondAttribute="bottom" id="uXa-mx-0r7"/>
+                        <constraint firstAttribute="trailing" secondItem="y4D-1C-xyw" secondAttribute="trailing" constant="16" id="wZw-dU-17f"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="H5K-Ou-zHb" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="9Zf-fa-i8T"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="t14-Cx-JAm" secondAttribute="trailing" id="AXV-io-8qN"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="dwC-Ec-I6e" secondAttribute="trailing" id="B71-kj-rbU"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="t14-Cx-JAm" secondAttribute="bottom" id="F2D-by-9bC"/>
+                <constraint firstItem="FPH-Kv-nSd" firstAttribute="top" secondItem="dwC-Ec-I6e" secondAttribute="bottom" id="J4c-Eq-Axc"/>
+                <constraint firstItem="H5K-Ou-zHb" firstAttribute="top" secondItem="FPH-Kv-nSd" secondAttribute="bottom" constant="8" id="Jhb-IK-cml"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="H5K-Ou-zHb" secondAttribute="bottom" constant="20" id="JxN-5I-69V"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="FPH-Kv-nSd" secondAttribute="trailing" id="Lbi-pK-AiF"/>
+                <constraint firstItem="dwC-Ec-I6e" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="fcX-Yg-a4p"/>
+                <constraint firstItem="t14-Cx-JAm" firstAttribute="top" secondItem="dwC-Ec-I6e" secondAttribute="bottom" id="kur-4J-pPs"/>
+                <constraint firstItem="FPH-Kv-nSd" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="rVG-rs-vLt"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="H5K-Ou-zHb" secondAttribute="trailing" constant="20" id="tTZ-rm-2df"/>
+                <constraint firstItem="t14-Cx-JAm" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="y5i-PY-cSe"/>
+                <constraint firstItem="dwC-Ec-I6e" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="ypQ-JF-1TL"/>
+            </constraints>
+            <point key="canvasLocation" x="141.59999999999999" y="144.3778110944528"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="btn_cancel" width="24" height="24"/>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

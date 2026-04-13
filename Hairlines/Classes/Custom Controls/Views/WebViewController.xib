@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="WebViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="activityIndicator" destination="1vR-op-et8" id="mDD-mq-8x4"/>
+                <outlet property="textView" destination="bhK-xQ-4BN" id="5z3-Ik-Unx"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+                <outlet property="webView" destination="O2J-uT-Vr2" id="XJ2-bV-toi"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4Wf-zz-nDc">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="1"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="gkY-VQ-lKV"/>
+                    </constraints>
+                </view>
+                <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="O2J-uT-Vr2">
+                    <rect key="frame" x="0.0" y="1" width="375" height="666"/>
+                    <color key="backgroundColor" red="0.36078431370000003" green="0.38823529410000002" blue="0.4039215686" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <wkWebViewConfiguration key="configuration">
+                        <audiovisualMediaTypes key="mediaTypesRequiringUserActionForPlayback" none="YES"/>
+                        <wkPreferences key="preferences"/>
+                    </wkWebViewConfiguration>
+                </wkWebView>
+                <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" animating="YES" style="whiteLarge" translatesAutoresizingMaskIntoConstraints="NO" id="1vR-op-et8">
+                    <rect key="frame" x="169" y="315" width="37" height="37"/>
+                    <color key="color" name="Button Primary Color"/>
+                </activityIndicatorView>
+                <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bhK-xQ-4BN">
+                    <rect key="frame" x="5" y="1" width="365" height="666"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <color key="textColor" name="placeholder active"/>
+                    <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                </textView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="4Wf-zz-nDc" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="8XN-9K-8yj"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="O2J-uT-Vr2" secondAttribute="trailing" id="RLj-8T-3TF"/>
+                <constraint firstAttribute="bottom" secondItem="O2J-uT-Vr2" secondAttribute="bottom" id="aEe-VC-J47"/>
+                <constraint firstItem="1vR-op-et8" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="asK-Al-gmT"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="bhK-xQ-4BN" secondAttribute="trailing" constant="5" id="eud-yS-Q6n"/>
+                <constraint firstAttribute="bottom" secondItem="bhK-xQ-4BN" secondAttribute="bottom" id="gQS-4H-9q4"/>
+                <constraint firstItem="1vR-op-et8" firstAttribute="centerY" secondItem="i5M-Pr-FkT" secondAttribute="centerY" id="hHf-JU-Y5e"/>
+                <constraint firstItem="bhK-xQ-4BN" firstAttribute="top" secondItem="4Wf-zz-nDc" secondAttribute="bottom" id="j4a-vx-97e"/>
+                <constraint firstItem="O2J-uT-Vr2" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="mOd-gZ-03l"/>
+                <constraint firstItem="O2J-uT-Vr2" firstAttribute="top" secondItem="4Wf-zz-nDc" secondAttribute="bottom" id="nOZ-fW-2s6"/>
+                <constraint firstItem="bhK-xQ-4BN" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="5" id="rHf-x1-pI0"/>
+                <constraint firstItem="4Wf-zz-nDc" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="xyR-9k-tMi"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="4Wf-zz-nDc" secondAttribute="trailing" id="xyr-J4-qMw"/>
+            </constraints>
+            <point key="canvasLocation" x="132" y="154.27286356821591"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="Button Primary Color">
+            <color red="0.99607843137254903" green="0.84313725490196079" blue="0.0" alpha="0.93599998950958252" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="placeholder active">
+            <color red="0.25099998712539673" green="0.2669999897480011" blue="0.32199999690055847" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

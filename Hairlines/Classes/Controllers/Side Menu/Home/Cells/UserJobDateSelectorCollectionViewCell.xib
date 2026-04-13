@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="UserJobDateSelectorCollectionViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="69" height="67"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="69" height="67"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Wed" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XLq-Qs-ck2">
+                        <rect key="frame" x="4" y="56" width="61" height="7"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="9"/>
+                        <color key="textColor" name="ButtonPrimaryLeft"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView hidden="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" image="circle" translatesAutoresizingMaskIntoConstraints="NO" id="i4V-Ql-Osx">
+                        <rect key="frame" x="14.5" y="8" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="40" id="EdP-jv-wuw"/>
+                            <constraint firstAttribute="height" constant="40" id="i74-bK-17v"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="13" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rcc-yn-TmZ">
+                        <rect key="frame" x="27" y="13.5" width="15.5" height="17"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                        <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dec" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="THY-0d-Rl8">
+                        <rect key="frame" x="28.5" y="32.5" width="12.5" height="7.5"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="6"/>
+                        <color key="textColor" name="ButtonPrimaryLeft"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="XLq-Qs-ck2" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="4" id="44B-Jm-Sg9"/>
+                <constraint firstAttribute="trailing" secondItem="XLq-Qs-ck2" secondAttribute="trailing" constant="4" id="CSE-Fo-oaf"/>
+                <constraint firstItem="THY-0d-Rl8" firstAttribute="centerX" secondItem="i4V-Ql-Osx" secondAttribute="centerX" id="GaA-cT-Siu"/>
+                <constraint firstAttribute="bottom" secondItem="XLq-Qs-ck2" secondAttribute="bottom" constant="4" id="O3R-q9-4hJ"/>
+                <constraint firstItem="rcc-yn-TmZ" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="PEa-RC-o97"/>
+                <constraint firstItem="rcc-yn-TmZ" firstAttribute="centerY" secondItem="i4V-Ql-Osx" secondAttribute="centerY" constant="-6" id="RRE-w7-bCj"/>
+                <constraint firstItem="i4V-Ql-Osx" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="8" id="Tii-k2-g4A"/>
+                <constraint firstItem="THY-0d-Rl8" firstAttribute="top" secondItem="rcc-yn-TmZ" secondAttribute="bottom" constant="2" id="eHD-S2-zGY"/>
+                <constraint firstItem="XLq-Qs-ck2" firstAttribute="top" secondItem="i4V-Ql-Osx" secondAttribute="bottom" constant="8" id="ghI-DS-jYT"/>
+                <constraint firstItem="i4V-Ql-Osx" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="mcw-jY-ZKS"/>
+            </constraints>
+            <size key="customSize" width="69" height="67"/>
+            <connections>
+                <outlet property="circleImageView" destination="i4V-Ql-Osx" id="jKG-D6-l1p"/>
+                <outlet property="dayLabel" destination="rcc-yn-TmZ" id="hpH-1b-pds"/>
+                <outlet property="dayNameLabel" destination="XLq-Qs-ck2" id="CdJ-LV-Ne3"/>
+                <outlet property="monthLabel" destination="THY-0d-Rl8" id="CGZ-LX-sW8"/>
+            </connections>
+            <point key="canvasLocation" x="175.19999999999999" y="123.68815592203899"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="circle" width="52" height="52"/>
+        <namedColor name="ButtonPrimaryLeft">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

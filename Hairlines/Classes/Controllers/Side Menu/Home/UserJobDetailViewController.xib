@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="UserJobDetailViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="continueButton" destination="U9f-oh-xQY" id="zWH-CO-p5H"/>
+                <outlet property="tableView" destination="gBN-ii-9xM" id="Il7-FQ-pQ1"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gPZ-gd-dgC">
+                    <rect key="frame" x="0.0" y="20" width="375" height="1"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="Tog-K4-gX5"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="gBN-ii-9xM">
+                    <rect key="frame" x="0.0" y="21" width="375" height="554"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </tableView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="U9f-oh-xQY" customClass="GetTightButton" customModule="HairLines" customModuleProvider="target">
+                    <rect key="frame" x="20" y="595" width="335" height="50"/>
+                    <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="uWs-Hb-IRy"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                    <state key="normal" title="CONTINUE"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="continueButtonTapped:" destination="-1" eventType="touchUpInside" id="UCU-Uc-8MW"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="gPZ-gd-dgC" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="7KF-Oe-n26"/>
+                <constraint firstItem="gPZ-gd-dgC" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="GzC-LC-0Xi"/>
+                <constraint firstItem="U9f-oh-xQY" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="KvL-6k-ZBA"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="gPZ-gd-dgC" secondAttribute="trailing" id="Mac-Tb-ibe"/>
+                <constraint firstItem="gBN-ii-9xM" firstAttribute="top" secondItem="gPZ-gd-dgC" secondAttribute="bottom" id="XrO-qm-BFc"/>
+                <constraint firstItem="U9f-oh-xQY" firstAttribute="top" secondItem="gBN-ii-9xM" secondAttribute="bottom" constant="20" id="fcq-Sr-aQu"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="gBN-ii-9xM" secondAttribute="trailing" id="oUb-M2-ODK"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="U9f-oh-xQY" secondAttribute="bottom" constant="22" id="pcF-yg-eCb"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="U9f-oh-xQY" secondAttribute="trailing" constant="20" id="qUC-om-AUL"/>
+                <constraint firstItem="gBN-ii-9xM" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="uXc-cC-nEa"/>
+            </constraints>
+            <point key="canvasLocation" x="130.40000000000001" y="141.67916041979012"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

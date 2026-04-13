@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Proxima Nova Bold.ttf">
+            <string>ProximaNova-Bold</string>
+        </array>
+        <array key="proxima_nova_reg.ttf">
+            <string>ProximaNova-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="130" id="KGk-i7-Jjw" customClass="RulerTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="345" height="130"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="345" height="130"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" scrollEnabled="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="H05-ec-s13">
+                        <rect key="frame" x="8" y="76" width="329" height="44"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="44" id="tVF-pF-CIZ"/>
+                        </constraints>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="KU5-gm-Pno">
+                            <size key="itemSize" width="2" height="45"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells/>
+                        <connections>
+                            <outlet property="dataSource" destination="-1" id="uHs-ZX-TLP"/>
+                            <outlet property="delegate" destination="-1" id="u7D-Ok-mxj"/>
+                        </connections>
+                    </collectionView>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="time_scroller" translatesAutoresizingMaskIntoConstraints="NO" id="bSb-qk-coN">
+                        <rect key="frame" x="147.5" y="60" width="50" height="60"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="50" id="DGc-ds-njY"/>
+                            <constraint firstAttribute="height" constant="60" id="US0-89-QXu"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pPW-Nq-LXa">
+                        <rect key="frame" x="153" y="36" width="39.5" height="19"/>
+                        <fontDescription key="fontDescription" name="ProximaNova-Regular" family="Proxima Nova" pointSize="16"/>
+                        <color key="textColor" name="TitleColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="PLANNED START OF THE WEEK." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tsF-AM-lbz">
+                        <rect key="frame" x="21" y="10" width="181" height="17"/>
+                        <fontDescription key="fontDescription" name="ProximaNova-Bold" family="Proxima Nova" pointSize="12"/>
+                        <color key="textColor" name="SectionColor"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="H05-ec-s13" secondAttribute="trailing" constant="8" id="4vs-40-FIn"/>
+                    <constraint firstAttribute="bottom" secondItem="H05-ec-s13" secondAttribute="bottom" constant="10" id="7Lg-ma-mgX"/>
+                    <constraint firstItem="bSb-qk-coN" firstAttribute="centerX" secondItem="H05-ec-s13" secondAttribute="centerX" id="ER8-s3-SJT"/>
+                    <constraint firstItem="bSb-qk-coN" firstAttribute="top" secondItem="pPW-Nq-LXa" secondAttribute="bottom" constant="5" id="NDe-wS-yhU"/>
+                    <constraint firstItem="pPW-Nq-LXa" firstAttribute="top" secondItem="tsF-AM-lbz" secondAttribute="bottom" constant="9" id="ivN-LE-E0y"/>
+                    <constraint firstItem="H05-ec-s13" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="8" id="nup-1J-CJc"/>
+                    <constraint firstItem="tsF-AM-lbz" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="21" id="pg4-ou-pQl"/>
+                    <constraint firstItem="pPW-Nq-LXa" firstAttribute="centerX" secondItem="bSb-qk-coN" secondAttribute="centerX" id="vGU-ya-fZh"/>
+                    <constraint firstItem="tsF-AM-lbz" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="vyv-mw-YMT"/>
+                    <constraint firstItem="bSb-qk-coN" firstAttribute="bottom" secondItem="H05-ec-s13" secondAttribute="bottom" id="wAh-1R-tFR"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="collectionView" destination="H05-ec-s13" id="oge-8c-eND"/>
+                <outlet property="headingLabel" destination="tsF-AM-lbz" id="L5d-Jf-5l4"/>
+                <outlet property="mainPinImageView" destination="bSb-qk-coN" id="cjQ-Nq-BnJ"/>
+                <outlet property="valueLabel" destination="pPW-Nq-LXa" id="Siz-BO-fUR"/>
+            </connections>
+            <point key="canvasLocation" x="152.80000000000001" y="102.54872563718142"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="time_scroller" width="96" height="51"/>
+        <namedColor name="SectionColor">
+            <color red="0.45098039215686275" green="0.45882352941176469" blue="0.51764705882352946" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="TitleColor">
+            <color red="0.25098039215686274" green="0.27058823529411763" blue="0.32549019607843138" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

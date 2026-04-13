@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="249" id="KGk-i7-Jjw" customClass="InComingChatTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="249"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="249"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="FkS-Q3-oK9">
+                        <rect key="frame" x="8" y="10" width="0.0" height="0.0"/>
+                        <subviews>
+                            <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="user_profile_menu" translatesAutoresizingMaskIntoConstraints="NO" id="BCv-vX-oS0">
+                                <rect key="frame" x="0.0" y="0.0" width="50" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="50" id="2V1-wj-5p9"/>
+                                    <constraint firstAttribute="height" constant="50" id="Etk-P0-dtl"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                    </stackView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="V1d-Af-Vzp" customClass="TriangleView" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="12" y="12" width="20" height="20"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="20" id="0cP-zJ-4Dm"/>
+                            <constraint firstAttribute="height" constant="20" id="4Db-WT-uVH"/>
+                        </constraints>
+                    </view>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="WRj-vy-lsa">
+                        <rect key="frame" x="24" y="12" width="144" height="229"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yIp-ce-3Y4">
+                                <rect key="frame" x="8" y="8" width="128" height="186"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <string key="text">hello there 
+this is a 
+dummy message 
+for testing 
+message cell. 
+Which can be very 
+lo
+ng or 
+very short</string>
+                                <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="12 feb, 7:18 PM" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lwC-v4-TTj">
+                                <rect key="frame" x="8" y="204" width="128" height="17"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="17" id="grf-OS-0iY"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="12"/>
+                                <color key="textColor" name="button text color"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" red="0.89803921568627454" green="0.71372549019607845" blue="0.32156862745098036" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="yIp-ce-3Y4" secondAttribute="trailing" constant="8" id="3GU-TN-fCK"/>
+                            <constraint firstAttribute="trailing" secondItem="lwC-v4-TTj" secondAttribute="trailing" constant="8" id="5do-Zq-Ycq"/>
+                            <constraint firstItem="yIp-ce-3Y4" firstAttribute="top" secondItem="WRj-vy-lsa" secondAttribute="top" constant="8" id="Oab-ck-hgq"/>
+                            <constraint firstItem="yIp-ce-3Y4" firstAttribute="leading" secondItem="WRj-vy-lsa" secondAttribute="leading" constant="8" id="Qv5-Z8-TrG"/>
+                            <constraint firstAttribute="bottom" secondItem="lwC-v4-TTj" secondAttribute="bottom" constant="8" id="W2B-lW-ejh"/>
+                            <constraint firstItem="lwC-v4-TTj" firstAttribute="leading" secondItem="yIp-ce-3Y4" secondAttribute="leading" id="jjD-Vp-GaS"/>
+                            <constraint firstItem="lwC-v4-TTj" firstAttribute="top" secondItem="yIp-ce-3Y4" secondAttribute="bottom" constant="10" id="pIf-cq-8xE"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="H7T-23-bOE">
+                        <rect key="frame" x="24" y="12" width="0.0" height="0.0"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" red="0.94117647059999998" green="0.94117647059999998" blue="0.94117647059999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="H7T-23-bOE" secondAttribute="trailing" constant="70" id="6fM-7L-xRp"/>
+                    <constraint firstItem="V1d-Af-Vzp" firstAttribute="top" secondItem="WRj-vy-lsa" secondAttribute="top" id="6wk-HP-iob"/>
+                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="WRj-vy-lsa" secondAttribute="trailing" constant="70" id="A9e-s2-6el"/>
+                    <constraint firstItem="WRj-vy-lsa" firstAttribute="top" secondItem="FkS-Q3-oK9" secondAttribute="top" constant="2" id="FVX-fM-y6O"/>
+                    <constraint firstItem="FkS-Q3-oK9" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="8" id="H3Y-Bs-iDE"/>
+                    <constraint firstAttribute="bottom" secondItem="WRj-vy-lsa" secondAttribute="bottom" constant="8" id="dz0-MU-ll0"/>
+                    <constraint firstItem="FkS-Q3-oK9" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="fHj-a7-dfp"/>
+                    <constraint firstItem="V1d-Af-Vzp" firstAttribute="leading" secondItem="WRj-vy-lsa" secondAttribute="leading" constant="-12" id="iGu-C2-CdV"/>
+                    <constraint firstItem="WRj-vy-lsa" firstAttribute="leading" secondItem="FkS-Q3-oK9" secondAttribute="trailing" constant="16" id="mdg-8R-dBV"/>
+                    <constraint firstItem="H7T-23-bOE" firstAttribute="leading" secondItem="WRj-vy-lsa" secondAttribute="leading" id="oNH-in-wyr"/>
+                    <constraint firstItem="WRj-vy-lsa" firstAttribute="top" secondItem="H7T-23-bOE" secondAttribute="bottom" id="uAp-m1-QnK"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="dateLabel" destination="lwC-v4-TTj" id="fQe-SX-do2"/>
+                <outlet property="messageLabel" destination="yIp-ce-3Y4" id="ULx-GK-qHG"/>
+                <outlet property="messageLabelSuperView" destination="WRj-vy-lsa" id="mMz-kk-SMH"/>
+                <outlet property="nameLabel" destination="H7T-23-bOE" id="hT0-48-UJB"/>
+                <outlet property="profileImageView" destination="BCv-vX-oS0" id="9Zc-dd-RJN"/>
+                <outlet property="triangleView" destination="V1d-Af-Vzp" id="hQ8-IT-AwS"/>
+            </connections>
+            <point key="canvasLocation" x="34" y="96.5"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="user_profile_menu" width="79" height="79"/>
+        <namedColor name="button text color">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

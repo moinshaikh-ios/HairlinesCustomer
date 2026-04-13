@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-Regular.ttf">
+            <string>Lato-Regular</string>
+        </array>
+        <array key="Proxima Nova Semibold.ttf">
+            <string>ProximaNova-Semibold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="PaymentMethodViewController" customModule="GetTighenUp" customModuleProvider="target">
+            <connections>
+                <outlet property="CvvTextField" destination="mKx-Im-v9b" id="rnE-Gf-gsX"/>
+                <outlet property="cardNoTextField" destination="yMs-VJ-U6O" id="cto-MR-Adm"/>
+                <outlet property="containerView" destination="dcY-rn-v32" id="JCS-4J-7kc"/>
+                <outlet property="expiryDateTextField" destination="lDF-QZ-y5J" id="OCu-gt-cJj"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dcY-rn-v32">
+                    <rect key="frame" x="0.0" y="318" width="375" height="349"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Add payment method to fund this credit transactions." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sh4-ea-l15">
+                            <rect key="frame" x="20" y="64" width="334" height="46"/>
+                            <fontDescription key="fontDescription" name="Lato-Regular" family="Lato" pointSize="15"/>
+                            <color key="textColor" name="PlaceholderInactive"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Payment method " textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ieW-29-wrC">
+                            <rect key="frame" x="104" y="14" width="167" height="36"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="36" id="o7n-nC-fEv"/>
+                                <constraint firstAttribute="width" constant="167" id="yT3-nU-OPH"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                            <color key="textColor" name="PlaceholderActive"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Credit card no" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="yMs-VJ-U6O" customClass="MBUITextField" customModule="GetTighenUp" customModuleProvider="target">
+                            <rect key="frame" x="15" y="135" width="345" height="45"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="45" id="Uze-aL-kV9"/>
+                            </constraints>
+                            <nil key="textColor"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="Credit card no"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="CVV No" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="mKx-Im-v9b" customClass="MBUITextField" customModule="GetTighenUp" customModuleProvider="target">
+                            <rect key="frame" x="194.5" y="199" width="164.5" height="45"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="45" id="e9i-lZ-eqa"/>
+                            </constraints>
+                            <nil key="textColor"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="string" keyPath="title" value="CVV No"/>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Exp date" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="lDF-QZ-y5J" customClass="MBUITextField" customModule="GetTighenUp" customModuleProvider="target">
+                            <rect key="frame" x="15" y="199" width="164.5" height="45"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="45" id="ldh-Ze-L39"/>
+                            </constraints>
+                            <nil key="textColor"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                        </textField>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5zg-2g-zdB" customClass="RoundButton" customModule="GetTighenUp" customModuleProvider="target">
+                            <rect key="frame" x="30" y="269" width="315" height="55"/>
+                            <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="55" id="QDe-w5-oVM"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="ProximaNova-Semibold" family="Proxima Nova" pointSize="16"/>
+                            <state key="normal" title="ADD PAYMENT METHOD"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="25"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="doneButtonTapped" destination="-1" eventType="touchUpInside" id="jPx-gP-14t"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="Sh4-ea-l15" secondAttribute="trailing" constant="21" id="00K-ES-OYC"/>
+                        <constraint firstItem="ieW-29-wrC" firstAttribute="top" secondItem="dcY-rn-v32" secondAttribute="top" constant="14" id="8sn-UG-FU2"/>
+                        <constraint firstAttribute="bottom" secondItem="5zg-2g-zdB" secondAttribute="bottom" constant="25" id="LS1-pn-eRv"/>
+                        <constraint firstItem="5zg-2g-zdB" firstAttribute="top" secondItem="mKx-Im-v9b" secondAttribute="bottom" constant="25" id="LVN-n3-5Qh"/>
+                        <constraint firstItem="5zg-2g-zdB" firstAttribute="leading" secondItem="dcY-rn-v32" secondAttribute="leading" constant="30" id="NcM-Xj-aWg"/>
+                        <constraint firstItem="yMs-VJ-U6O" firstAttribute="top" secondItem="Sh4-ea-l15" secondAttribute="bottom" constant="25" id="P7j-ej-AoR"/>
+                        <constraint firstItem="Sh4-ea-l15" firstAttribute="leading" secondItem="dcY-rn-v32" secondAttribute="leading" constant="20" id="R3l-ey-7aq"/>
+                        <constraint firstItem="lDF-QZ-y5J" firstAttribute="top" secondItem="yMs-VJ-U6O" secondAttribute="bottom" constant="19" id="TIR-WE-hN9"/>
+                        <constraint firstItem="mKx-Im-v9b" firstAttribute="leading" secondItem="lDF-QZ-y5J" secondAttribute="trailing" constant="15" id="aEq-wx-w4U"/>
+                        <constraint firstItem="lDF-QZ-y5J" firstAttribute="width" secondItem="mKx-Im-v9b" secondAttribute="width" id="dO4-mi-n4H"/>
+                        <constraint firstAttribute="trailing" secondItem="mKx-Im-v9b" secondAttribute="trailing" constant="16" id="dgT-GX-FdA"/>
+                        <constraint firstItem="Sh4-ea-l15" firstAttribute="top" secondItem="ieW-29-wrC" secondAttribute="bottom" constant="14" id="dqm-1K-mec"/>
+                        <constraint firstItem="mKx-Im-v9b" firstAttribute="top" secondItem="yMs-VJ-U6O" secondAttribute="bottom" constant="19" id="eXL-hs-V6C"/>
+                        <constraint firstAttribute="trailing" secondItem="yMs-VJ-U6O" secondAttribute="trailing" constant="15" id="gd8-pF-0WG"/>
+                        <constraint firstAttribute="height" constant="349" id="irt-w0-4vm"/>
+                        <constraint firstItem="ieW-29-wrC" firstAttribute="centerX" secondItem="dcY-rn-v32" secondAttribute="centerX" id="jaG-Sn-UhY"/>
+                        <constraint firstItem="lDF-QZ-y5J" firstAttribute="leading" secondItem="dcY-rn-v32" secondAttribute="leading" constant="15" id="kZB-2C-ZXn"/>
+                        <constraint firstAttribute="trailing" secondItem="5zg-2g-zdB" secondAttribute="trailing" constant="30" id="pb9-bl-fk7"/>
+                        <constraint firstItem="yMs-VJ-U6O" firstAttribute="leading" secondItem="dcY-rn-v32" secondAttribute="leading" constant="15" id="ppQ-NZ-NLQ"/>
+                        <constraint firstItem="5zg-2g-zdB" firstAttribute="top" secondItem="lDF-QZ-y5J" secondAttribute="bottom" constant="25" id="zXP-7Y-Kix"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="dcY-rn-v32" firstAttribute="bottom" secondItem="fnl-2z-Ty3" secondAttribute="bottom" id="1mn-cQ-uXw"/>
+                <constraint firstItem="dcY-rn-v32" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="6EN-6K-Oxt"/>
+                <constraint firstItem="dcY-rn-v32" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="h77-HS-bAS"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <point key="canvasLocation" x="33.5" y="53.5"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.043137254901960784" green="0.34509803921568627" blue="0.63921568627450975" alpha="0.93599998950958252" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="PlaceholderActive">
+            <color red="0.25098039215686274" green="0.27058823529411763" blue="0.32156862745098042" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="PlaceholderInactive">
+            <color red="0.62352941176470589" green="0.61960784313725492" blue="0.62352941176470589" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

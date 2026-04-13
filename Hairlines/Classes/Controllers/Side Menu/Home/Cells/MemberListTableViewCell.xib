@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="39" id="KGk-i7-Jjw" customClass="MemberListTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="478" height="38"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="478" height="38"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="9QP-47-Vps">
+                        <rect key="frame" x="20" y="0.0" width="438" height="38"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Select Gender" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="We6-jX-adP">
+                                <rect key="frame" x="175.5" y="10.5" width="87.5" height="17"/>
+                                <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                                <color key="textColor" red="0.19607843137254902" green="0.19215686274509802" blue="0.21176470588235294" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="49w-KI-wl6">
+                                <rect key="frame" x="406" y="7" width="24" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="0oD-pb-BXu"/>
+                                    <constraint firstAttribute="width" constant="24" id="g6x-Sy-f6O"/>
+                                </constraints>
+                                <state key="normal" image="icon_edit"/>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="We6-jX-adP" firstAttribute="centerX" secondItem="9QP-47-Vps" secondAttribute="centerX" id="2u6-cj-HHj"/>
+                            <constraint firstAttribute="trailing" secondItem="49w-KI-wl6" secondAttribute="trailing" constant="8" id="LBK-By-Yxh"/>
+                            <constraint firstItem="We6-jX-adP" firstAttribute="centerY" secondItem="9QP-47-Vps" secondAttribute="centerY" id="nK5-6P-cac"/>
+                            <constraint firstAttribute="height" constant="38" id="ohV-El-tun"/>
+                            <constraint firstItem="We6-jX-adP" firstAttribute="centerY" secondItem="9QP-47-Vps" secondAttribute="centerY" id="qtS-TQ-YDw"/>
+                            <constraint firstItem="49w-KI-wl6" firstAttribute="centerY" secondItem="9QP-47-Vps" secondAttribute="centerY" id="std-61-WxR"/>
+                            <constraint firstItem="We6-jX-adP" firstAttribute="centerY" secondItem="9QP-47-Vps" secondAttribute="centerY" id="w4O-6b-3Rc"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" red="0.86666666670000003" green="0.86666666670000003" blue="0.86666666670000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="9QP-47-Vps" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="DKv-gw-fdP"/>
+                    <constraint firstAttribute="bottom" secondItem="9QP-47-Vps" secondAttribute="bottom" id="DZm-Ho-arr"/>
+                    <constraint firstAttribute="trailing" secondItem="9QP-47-Vps" secondAttribute="trailing" constant="20" id="fxK-qb-cyv"/>
+                    <constraint firstItem="9QP-47-Vps" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="nvI-Pv-tma"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="memberEditButton" destination="49w-KI-wl6" id="iaa-qY-e6Y"/>
+                <outlet property="titleLabel" destination="We6-jX-adP" id="aQa-zf-7AV"/>
+            </connections>
+            <point key="canvasLocation" x="17.39130434782609" y="102.12053571428571"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="icon_edit" width="24" height="24"/>
+    </resources>
+</document>

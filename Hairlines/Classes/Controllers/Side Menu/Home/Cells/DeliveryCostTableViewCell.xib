@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="50" id="KGk-i7-Jjw" customClass="DeliveryCostTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cost Breakdown" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2oI-qa-Mgh">
+                        <rect key="frame" x="16" y="15.5" width="111.5" height="19.5"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="19.5" id="Xug-Ll-1N5"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pPF-3g-xRe">
+                        <rect key="frame" x="280" y="25" width="0.0" height="0.0"/>
+                        <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="16"/>
+                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="ujh-Hz-7b6">
+                        <rect key="frame" x="280" y="13" width="24" height="24"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="arrow_right" translatesAutoresizingMaskIntoConstraints="NO" id="rd1-wy-2b8">
+                                <rect key="frame" x="0.0" y="0.0" width="24" height="24"/>
+                            </imageView>
+                        </subviews>
+                    </stackView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="82U-vp-Myj">
+                        <rect key="frame" x="16" y="49.5" width="304" height="0.5"/>
+                        <color key="backgroundColor" white="0.66666666669999997" alpha="0.50979238010000005" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="0.5" id="Z4I-uC-bMF"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="82U-vp-Myj" secondAttribute="bottom" id="1xY-gz-huw"/>
+                    <constraint firstItem="2oI-qa-Mgh" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="Ftx-Qo-yMS"/>
+                    <constraint firstAttribute="trailing" secondItem="82U-vp-Myj" secondAttribute="trailing" id="LKs-Bl-Lv6"/>
+                    <constraint firstAttribute="trailing" secondItem="ujh-Hz-7b6" secondAttribute="trailing" constant="16" id="YQS-Xn-6Da"/>
+                    <constraint firstItem="pPF-3g-xRe" firstAttribute="centerY" secondItem="2oI-qa-Mgh" secondAttribute="centerY" id="cei-jG-M9G"/>
+                    <constraint firstItem="ujh-Hz-7b6" firstAttribute="centerY" secondItem="2oI-qa-Mgh" secondAttribute="centerY" id="egH-vv-cWF"/>
+                    <constraint firstItem="2oI-qa-Mgh" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="16" id="mhy-Ts-ehc"/>
+                    <constraint firstItem="82U-vp-Myj" firstAttribute="leading" secondItem="2oI-qa-Mgh" secondAttribute="leading" id="t0F-fp-WKk"/>
+                    <constraint firstItem="ujh-Hz-7b6" firstAttribute="leading" secondItem="pPF-3g-xRe" secondAttribute="trailing" id="uC3-tg-JME"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="ammountLabel" destination="pPF-3g-xRe" id="eQm-dI-5zu"/>
+                <outlet property="arrowTrailing" destination="YQS-Xn-6Da" id="vQV-X9-elh"/>
+                <outlet property="bottomLine" destination="82U-vp-Myj" id="3Cn-FS-Mwb"/>
+                <outlet property="deliveryCostLabel" destination="2oI-qa-Mgh" id="mLw-Dp-kDQ"/>
+                <outlet property="imageViewStack" destination="ujh-Hz-7b6" id="Ec2-yU-JDG"/>
+                <outlet property="rightArrow" destination="rd1-wy-2b8" id="RhZ-jO-Xg7"/>
+            </connections>
+            <point key="canvasLocation" x="24" y="54.872563718140931"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="arrow_right" width="24" height="24"/>
+    </resources>
+</document>

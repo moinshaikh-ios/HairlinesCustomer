@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="JobRequestViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="acceptButton" destination="34R-rx-JiI" id="A9m-BU-pRH"/>
+                <outlet property="bottomSheetView" destination="1jT-sC-eVE" id="fKZ-GY-1KO"/>
+                <outlet property="descriptionTextView" destination="qhk-4y-MUQ" id="Fhr-bL-ASb"/>
+                <outlet property="profileImageView" destination="5HY-rg-f7v" id="mN8-vu-n37"/>
+                <outlet property="rateLabel" destination="wlF-EL-PMO" id="n5U-Sv-sP5"/>
+                <outlet property="ratingView" destination="lBt-bw-Ggu" id="gnI-Wu-PUZ"/>
+                <outlet property="rejectButton" destination="RGN-Fw-pkG" id="yjq-zQ-I0J"/>
+                <outlet property="subHeadingLabel" destination="6PB-o1-1RC" id="fWC-8G-ONB"/>
+                <outlet property="titleLabel" destination="WxH-Rc-nH5" id="TUQ-Yl-zfg"/>
+                <outlet property="userContentView" destination="DuJ-BU-SNd" id="WX8-07-Ehx"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+                <outlet property="workerNameLabel" destination="ExS-ni-sXg" id="dMx-cv-ONN"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1jT-sC-eVE">
+                    <rect key="frame" x="0.0" y="268.5" width="375" height="398.5"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Appointment Rejected" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WxH-Rc-nH5">
+                            <rect key="frame" x="18" y="20" width="202.5" height="24"/>
+                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="20"/>
+                            <color key="textColor" name="TitleColor"/>
+                            <nil key="highlightedColor"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                        </label>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DuJ-BU-SNd">
+                            <rect key="frame" x="0.0" y="44" width="375" height="149.5"/>
+                            <subviews>
+                                <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lBt-bw-Ggu" customClass="CosmosView" customModule="Cosmos">
+                                    <rect key="frame" x="104" y="88" width="100" height="20"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="20" id="BK8-Fk-u2w"/>
+                                        <constraint firstAttribute="width" constant="100" id="d3j-DA-s27"/>
+                                    </constraints>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="filledColor">
+                                            <color key="value" red="0.94901960780000005" green="0.56078431370000004" blue="0.1764705882" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="emptyColor">
+                                            <color key="value" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="starMargin">
+                                            <real key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="starSize">
+                                            <real key="value" value="18"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="totalStars">
+                                            <integer key="value" value="5"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="rating">
+                                            <real key="value" value="4"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="emptyBorderColor">
+                                            <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </view>
+                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icon_default_image" translatesAutoresizingMaskIntoConstraints="NO" id="5HY-rg-f7v">
+                                    <rect key="frame" x="18" y="72" width="70" height="70"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="70" id="PIc-Br-zM8"/>
+                                        <constraint firstAttribute="width" constant="70" id="zqH-5e-yS2"/>
+                                    </constraints>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="isCirculer" value="YES"/>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                            <color key="value" name="DescriptionTextLight"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                            <integer key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </imageView>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ExS-ni-sXg">
+                                    <rect key="frame" x="104" y="80" width="0.0" height="0.0"/>
+                                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="20"/>
+                                    <color key="textColor" systemColor="darkTextColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your Pro" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1ZT-3W-kWg">
+                                    <rect key="frame" x="18" y="46" width="51.5" height="17"/>
+                                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                                    <color key="textColor" name="TitleColor"/>
+                                    <nil key="highlightedColor"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                                    </userDefinedRuntimeAttributes>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="4.0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wlF-EL-PMO">
+                                    <rect key="frame" x="209" y="89.5" width="18.5" height="17"/>
+                                    <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                                    <color key="textColor" name="DescriptionTextLight"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Consider to reassign your Pro." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6PB-o1-1RC">
+                                    <rect key="frame" x="18" y="15" width="200.5" height="19.5"/>
+                                    <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                                    <color key="textColor" name="TitleColor"/>
+                                    <nil key="highlightedColor"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                                    </userDefinedRuntimeAttributes>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="5HY-rg-f7v" secondAttribute="bottom" constant="7.5" id="11d-h7-ZJp"/>
+                                <constraint firstItem="6PB-o1-1RC" firstAttribute="top" secondItem="DuJ-BU-SNd" secondAttribute="top" constant="15" id="818-Le-cUa"/>
+                                <constraint firstItem="lBt-bw-Ggu" firstAttribute="top" secondItem="ExS-ni-sXg" secondAttribute="bottom" constant="8" id="9bb-8V-def"/>
+                                <constraint firstItem="5HY-rg-f7v" firstAttribute="top" secondItem="1ZT-3W-kWg" secondAttribute="bottom" constant="9" id="CEN-Qu-t1g"/>
+                                <constraint firstItem="ExS-ni-sXg" firstAttribute="top" secondItem="5HY-rg-f7v" secondAttribute="top" constant="8" id="KpV-bp-JsH"/>
+                                <constraint firstItem="1ZT-3W-kWg" firstAttribute="leading" secondItem="5HY-rg-f7v" secondAttribute="leading" id="LaJ-cj-8BU"/>
+                                <constraint firstItem="wlF-EL-PMO" firstAttribute="leading" secondItem="lBt-bw-Ggu" secondAttribute="trailing" constant="5" id="RSA-bQ-YJF"/>
+                                <constraint firstItem="ExS-ni-sXg" firstAttribute="leading" secondItem="5HY-rg-f7v" secondAttribute="trailing" constant="16" id="VVL-Pf-aly"/>
+                                <constraint firstItem="1ZT-3W-kWg" firstAttribute="top" secondItem="6PB-o1-1RC" secondAttribute="bottom" constant="11.5" id="g8F-Ky-X57"/>
+                                <constraint firstItem="wlF-EL-PMO" firstAttribute="centerY" secondItem="lBt-bw-Ggu" secondAttribute="centerY" id="gr3-jw-XPX"/>
+                                <constraint firstItem="lBt-bw-Ggu" firstAttribute="leading" secondItem="ExS-ni-sXg" secondAttribute="leading" id="ilt-A0-EpH"/>
+                            </constraints>
+                        </view>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="mgl-rg-JTE">
+                            <rect key="frame" x="20" y="268.5" width="335" height="110"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="34R-rx-JiI" customClass="TradesMenButton" customModule="HairLines" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="0.0" width="335" height="50"/>
+                                    <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                                    <state key="normal" title="REPOST APPOINTMENT">
+                                        <color key="titleColor" name="BGColor"/>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="2"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="acceptButtonTapped:" destination="-1" eventType="touchUpInside" id="06O-u7-wKb"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RGN-Fw-pkG">
+                                    <rect key="frame" x="0.0" y="60" width="335" height="50"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="50" id="Tql-tO-J4y"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="16"/>
+                                    <state key="normal" title="Delete Appointment">
+                                        <color key="titleColor" red="0.13333" green="0.17646999999999999" blue="0.38823999999999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                            <color key="value" name="ButtonPrimaryColor"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                            <real key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="2"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="rejectButtonTapped:" destination="-1" eventType="touchUpInside" id="Uyc-Wk-r3P"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstItem="RGN-Fw-pkG" firstAttribute="height" secondItem="34R-rx-JiI" secondAttribute="height" id="nD4-uB-uE7"/>
+                                <constraint firstItem="RGN-Fw-pkG" firstAttribute="width" secondItem="34R-rx-JiI" secondAttribute="width" id="zwo-Bz-Bsd"/>
+                            </constraints>
+                        </stackView>
+                        <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="qhk-4y-MUQ">
+                            <rect key="frame" x="20" y="194.5" width="335" height="64"/>
+                            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="64" id="aRi-yq-5zF"/>
+                            </constraints>
+                            <color key="textColor" name="DescriptionTextLight"/>
+                            <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                            <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                        </textView>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dg9-Ce-aWu">
+                            <rect key="frame" x="20" y="193.5" width="355" height="1"/>
+                            <color key="backgroundColor" name="Card Stock"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="1" id="LWG-JG-2mD"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="iPG-EP-SHa"/>
+                    <color key="backgroundColor" name="PopUp Bg"/>
+                    <constraints>
+                        <constraint firstItem="Dg9-Ce-aWu" firstAttribute="leading" secondItem="1jT-sC-eVE" secondAttribute="leading" constant="20" id="2xT-xm-BHx"/>
+                        <constraint firstItem="qhk-4y-MUQ" firstAttribute="leading" secondItem="1jT-sC-eVE" secondAttribute="leading" constant="20" id="9Eb-Cf-uGC"/>
+                        <constraint firstItem="iPG-EP-SHa" firstAttribute="bottom" secondItem="mgl-rg-JTE" secondAttribute="bottom" constant="20" id="9t9-Ex-Fjr"/>
+                        <constraint firstItem="qhk-4y-MUQ" firstAttribute="top" secondItem="Dg9-Ce-aWu" secondAttribute="bottom" id="EWj-SV-A6U"/>
+                        <constraint firstAttribute="trailing" secondItem="mgl-rg-JTE" secondAttribute="trailing" constant="20" id="Kht-N1-cXj"/>
+                        <constraint firstItem="DuJ-BU-SNd" firstAttribute="top" secondItem="WxH-Rc-nH5" secondAttribute="bottom" id="OcF-dM-c8A"/>
+                        <constraint firstItem="DuJ-BU-SNd" firstAttribute="leading" secondItem="1jT-sC-eVE" secondAttribute="leading" id="PeK-IW-i6g"/>
+                        <constraint firstAttribute="trailing" secondItem="Dg9-Ce-aWu" secondAttribute="trailing" id="Tt7-bf-vuA"/>
+                        <constraint firstItem="Dg9-Ce-aWu" firstAttribute="top" secondItem="DuJ-BU-SNd" secondAttribute="bottom" id="UzY-Pt-oWn"/>
+                        <constraint firstItem="WxH-Rc-nH5" firstAttribute="leading" secondItem="1jT-sC-eVE" secondAttribute="leading" constant="18" id="VNn-yI-tYM"/>
+                        <constraint firstItem="6PB-o1-1RC" firstAttribute="leading" secondItem="WxH-Rc-nH5" secondAttribute="leading" id="WCC-Hr-XT9"/>
+                        <constraint firstAttribute="trailing" secondItem="DuJ-BU-SNd" secondAttribute="trailing" id="Wc5-DR-VWA"/>
+                        <constraint firstItem="1ZT-3W-kWg" firstAttribute="leading" secondItem="WxH-Rc-nH5" secondAttribute="leading" id="hVL-8f-Sq4"/>
+                        <constraint firstItem="WxH-Rc-nH5" firstAttribute="top" secondItem="1jT-sC-eVE" secondAttribute="top" constant="20" id="iKa-2k-Q3L"/>
+                        <constraint firstItem="mgl-rg-JTE" firstAttribute="leading" secondItem="1jT-sC-eVE" secondAttribute="leading" constant="20" id="qIa-bJ-Efn"/>
+                        <constraint firstAttribute="trailing" secondItem="qhk-4y-MUQ" secondAttribute="trailing" constant="20" id="sJ1-XX-mux"/>
+                        <constraint firstItem="mgl-rg-JTE" firstAttribute="top" secondItem="qhk-4y-MUQ" secondAttribute="bottom" constant="10" id="uLH-o2-hsh"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="0.0" alpha="0.5" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="1jT-sC-eVE" secondAttribute="bottom" id="ag8-S8-epa"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="1jT-sC-eVE" secondAttribute="trailing" id="fMt-ZA-bf4"/>
+                <constraint firstItem="1jT-sC-eVE" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="wdz-O0-E8v"/>
+            </constraints>
+            <point key="canvasLocation" x="53.600000000000001" y="88.15592203898052"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="icon_default_image" width="72" height="72"/>
+        <namedColor name="BGColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Card Stock">
+            <color red="0.92500001192092896" green="0.92500001192092896" blue="0.92500001192092896" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DescriptionTextLight">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="PopUp Bg">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="TitleColor">
+            <color red="0.25098039215686274" green="0.27058823529411763" blue="0.32549019607843138" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="darkTextColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

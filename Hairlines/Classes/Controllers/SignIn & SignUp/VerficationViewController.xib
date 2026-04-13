@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19162" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19144"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Proxima Nova Bold.ttf">
+            <string>ProximaNova-Bold</string>
+        </array>
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="VerficationViewController" customModule="HairLines" customModuleProvider="target">
+            <connections>
+                <outlet property="detailLabel" destination="tUy-MO-fnR" id="0AA-0O-WkY"/>
+                <outlet property="firstTextField" destination="NDt-Fg-30u" id="eb1-BJ-zxZ"/>
+                <outlet property="fourthTextField" destination="kYO-bF-eqd" id="R5U-LJ-IRQ"/>
+                <outlet property="secondTextField" destination="m29-7C-2Qd" id="Joh-9y-sdG"/>
+                <outlet property="thirdTextField" destination="6uy-J8-0Lz" id="IZe-OC-20X"/>
+                <outlet property="verifyCodeButton" destination="GnE-iH-f2M" id="m0m-aL-zlK"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Please enter your verify code we have sent to your phone numer +923345406869" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tUy-MO-fnR">
+                    <rect key="frame" x="20" y="79" width="335" height="33.5"/>
+                    <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                    <color key="textColor" name="DescriptionTextLight"/>
+                    <nil key="highlightedColor"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                </label>
+                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="14" translatesAutoresizingMaskIntoConstraints="NO" id="OnZ-xf-82Z">
+                    <rect key="frame" x="46.5" y="152.5" width="282" height="65"/>
+                    <subviews>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="NDt-Fg-30u" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="0.0" width="60" height="65"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="60" id="hV6-pZ-2Bc"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="24"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="maxLength">
+                                    <integer key="value" value="1"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="m29-7C-2Qd" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                            <rect key="frame" x="74" y="0.0" width="60" height="65"/>
+                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="24"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="6uy-J8-0Lz" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                            <rect key="frame" x="148" y="0.0" width="60" height="65"/>
+                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="24"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                        </textField>
+                        <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="kYO-bF-eqd" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                            <rect key="frame" x="222" y="0.0" width="60" height="65"/>
+                            <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="24"/>
+                            <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                        </textField>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="65" id="Fyr-Dq-NNL"/>
+                    </constraints>
+                </stackView>
+                <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="GJH-0v-qL9">
+                    <rect key="frame" x="139" y="246.5" width="97" height="28.5"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <state key="normal">
+                        <attributedString key="attributedTitle">
+                            <fragment content="RESEND CODE">
+                                <attributes>
+                                    <color key="NSColor" red="0.13333333333333333" green="0.1764705882352941" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <font key="NSFont" metaFont="system" size="14"/>
+                                    <integer key="NSUnderline" value="1"/>
+                                </attributes>
+                            </fragment>
+                        </attributedString>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="resendButtonTapped:" destination="-1" eventType="touchUpInside" id="iqW-cB-rC0"/>
+                    </connections>
+                </button>
+                <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GnE-iH-f2M" customClass="GetTightButton" customModule="HairLines" customModuleProvider="target">
+                    <rect key="frame" x="20" y="563.5" width="335" height="50"/>
+                    <color key="backgroundColor" name="ButtonPrimaryColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="hlv-Yl-wOj"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="ProximaNova-Bold" family="Proxima Nova" pointSize="16"/>
+                    <state key="normal" title="CONTINUE">
+                        <color key="titleColor" name="ButtonTextColor"/>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="verifyButtonTapped:" destination="-1" eventType="touchUpInside" id="a6F-xX-53V"/>
+                    </connections>
+                </button>
+                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" alignment="center" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="waT-sk-llk">
+                    <rect key="frame" x="37.5" y="623.5" width="300.5" height="28.5"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Want to change the number ?" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nsF-A0-pmG">
+                            <rect key="frame" x="0.0" y="6" width="176.5" height="17"/>
+                            <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                            <color key="textColor" name="DescriptionTextLight"/>
+                            <nil key="highlightedColor"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3Qb-hO-5DT">
+                            <rect key="frame" x="179.5" y="0.0" width="121" height="28.5"/>
+                            <state key="normal">
+                                <attributedString key="attributedTitle">
+                                    <fragment content="CHANGE NUMBER">
+                                        <attributes>
+                                            <color key="NSColor" red="0.13333333333333333" green="0.1764705882352941" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <font key="NSFont" metaFont="system" size="14"/>
+                                            <integer key="NSUnderline" value="1"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                            </state>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="changeNumberButtonTapped:" destination="-1" eventType="touchUpInside" id="CpR-3q-8dO"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                </stackView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Verify Number" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jAM-Rj-SKj">
+                    <rect key="frame" x="20" y="40" width="128.5" height="24"/>
+                    <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="20"/>
+                    <color key="textColor" name="ButtonTextColor"/>
+                    <nil key="highlightedColor"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="localized" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" name="BGColor"/>
+            <constraints>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="GnE-iH-f2M" secondAttribute="trailing" constant="20" id="0ov-YX-GWl"/>
+                <constraint firstItem="waT-sk-llk" firstAttribute="top" secondItem="GnE-iH-f2M" secondAttribute="bottom" constant="10" id="Cs6-Iq-TnU"/>
+                <constraint firstItem="OnZ-xf-82Z" firstAttribute="top" secondItem="tUy-MO-fnR" secondAttribute="bottom" constant="40" id="DVG-3e-5Ch"/>
+                <constraint firstItem="GnE-iH-f2M" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="HL3-Jm-7Ie"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="waT-sk-llk" secondAttribute="bottom" constant="15" id="KGa-3i-7nj"/>
+                <constraint firstAttribute="trailing" secondItem="tUy-MO-fnR" secondAttribute="trailing" constant="20" id="MbN-TO-dTd"/>
+                <constraint firstItem="tUy-MO-fnR" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="QKo-vb-qHN"/>
+                <constraint firstItem="GJH-0v-qL9" firstAttribute="top" secondItem="OnZ-xf-82Z" secondAttribute="bottom" constant="29" id="VqX-J4-Sim"/>
+                <constraint firstItem="jAM-Rj-SKj" firstAttribute="leading" secondItem="tUy-MO-fnR" secondAttribute="leading" id="XrN-kO-HQE"/>
+                <constraint firstItem="GJH-0v-qL9" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="fL0-Yi-6Ge"/>
+                <constraint firstItem="tUy-MO-fnR" firstAttribute="top" secondItem="jAM-Rj-SKj" secondAttribute="bottom" constant="15" id="glC-hf-CHv"/>
+                <constraint firstItem="waT-sk-llk" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="k5f-4c-KK6"/>
+                <constraint firstItem="jAM-Rj-SKj" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="40" id="nNq-yR-5Re"/>
+                <constraint firstItem="OnZ-xf-82Z" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="qbu-lQ-U8s"/>
+            </constraints>
+            <point key="canvasLocation" x="134" y="155"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="6uy-J8-0Lz">
+            <size key="intrinsicContentSize" width="5" height="30.5"/>
+        </designable>
+        <designable name="NDt-Fg-30u">
+            <size key="intrinsicContentSize" width="5" height="30.5"/>
+        </designable>
+        <designable name="kYO-bF-eqd">
+            <size key="intrinsicContentSize" width="5" height="30.5"/>
+        </designable>
+        <designable name="m29-7C-2Qd">
+            <size key="intrinsicContentSize" width="5" height="30.5"/>
+        </designable>
+    </designables>
+    <resources>
+        <namedColor name="BGColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonTextColor">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DescriptionTextLight">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

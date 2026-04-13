@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="990" id="KGk-i7-Jjw" customClass="ProfileTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="1006"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="1006"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" tag="4" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icon_default_image_full" translatesAutoresizingMaskIntoConstraints="NO" id="sSd-8t-sQt">
+                        <rect key="frame" x="122.5" y="35" width="130" height="130"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="130" id="kXh-vU-Th9"/>
+                            <constraint firstAttribute="width" constant="130" id="t6I-IF-VIf"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" name="Description Text Light Color"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RTu-bl-ktE">
+                        <rect key="frame" x="232.5" y="50" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="40" id="Bi8-zo-3iI"/>
+                            <constraint firstAttribute="width" constant="40" id="NuX-k9-Zsm"/>
+                        </constraints>
+                        <state key="normal" backgroundImage="icon_upload_photo"/>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="User Name" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hgx-Pv-B00">
+                        <rect key="frame" x="127.5" y="180" width="120.5" height="0.0"/>
+                        <constraints>
+                            <constraint firstAttribute="height" id="xc5-r0-b8a"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="24"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view userInteractionEnabled="NO" contentMode="center" translatesAutoresizingMaskIntoConstraints="NO" id="6dj-Fq-3W7" customClass="CosmosView" customModule="Cosmos">
+                        <rect key="frame" x="137.5" y="185" width="80" height="20"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="3Pb-6z-0Ca"/>
+                            <constraint firstAttribute="width" constant="80" id="AkJ-5v-DyD"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="totalStars">
+                                <integer key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="rating">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="emptyBorderWidth">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="starSize">
+                                <real key="value" value="15"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="image" keyPath="filledImage" value="icon_rating"/>
+                            <userDefinedRuntimeAttribute type="image" keyPath="emptyImage" value="icon_rating_inactive"/>
+                            <userDefinedRuntimeAttribute type="color" keyPath="filledColor">
+                                <color key="value" name="Star Filled Color"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="emptyColor">
+                                <color key="value" name="Star Empty Color"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0.0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rwi-y7-at3">
+                        <rect key="frame" x="237.5" y="185" width="19.5" height="16.5"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="14"/>
+                        <color key="textColor" name="Description Text Dark Color"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="e.g John" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="hsP-pA-els" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="225" width="152.5" height="70"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="70" id="XQv-9Y-CJs"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="First Name"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="e.g wick" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="bsh-uu-Mab" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="197.5" y="225" width="152.5" height="70"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Last Name"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="cwm-6Q-Jz0">
+                        <rect key="frame" x="25" y="310" width="325" height="70"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Male" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="L6j-cA-zKb" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="152.5" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="XKK-EA-roO"/>
+                                </constraints>
+                                <color key="textColor" name="PlaceholderActive"/>
+                                <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Gender"/>
+                                </userDefinedRuntimeAttributes>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="25/10/1990" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="MXI-JO-qyi" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                                <rect key="frame" x="172.5" y="0.0" width="152.5" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="i6S-tY-P3S"/>
+                                </constraints>
+                                <color key="textColor" name="PlaceholderActive"/>
+                                <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Date of Birth"/>
+                                </userDefinedRuntimeAttributes>
+                            </textField>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="70" id="ieJ-hT-Y2f"/>
+                        </constraints>
+                    </stackView>
+                    <textField opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" enabled="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="+931234567" borderStyle="roundedRect" placeholder="PHONE NUMBER" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="hsZ-Cc-Vcx" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="395" width="325" height="70"/>
+                        <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <textInputTraits key="textInputTraits" keyboardType="phonePad"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Phone Number"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="e.g you@mail.com" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="nGu-vt-RuV" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="480" width="325" height="70"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="emailAddress"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Email"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="None" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TyQ-Jy-fUq" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="565" width="325" height="70"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="70" id="Ecb-mv-ZFq"/>
+                        </constraints>
+                        <color key="textColor" name="PlaceholderActive"/>
+                        <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                        <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Disability"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tdb-6u-uwy">
+                        <rect key="frame" x="25" y="650" width="325" height="70"/>
+                        <subviews>
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Change Password" placeholder="Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="RoB-Qu-Ind" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="325" height="70"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="y0D-wB-XtN"/>
+                                </constraints>
+                                <color key="textColor" name="ButtonPrimaryColor"/>
+                                <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="16"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Password"/>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="6"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </textField>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="RoB-Qu-Ind" firstAttribute="leading" secondItem="tdb-6u-uwy" secondAttribute="leading" id="Ane-Ni-SrC"/>
+                            <constraint firstAttribute="bottom" secondItem="RoB-Qu-Ind" secondAttribute="bottom" id="NtZ-NR-CJW"/>
+                            <constraint firstAttribute="trailing" secondItem="RoB-Qu-Ind" secondAttribute="trailing" id="Xte-HH-wA8"/>
+                            <constraint firstAttribute="height" constant="70" id="Zzp-TN-Jon"/>
+                            <constraint firstItem="RoB-Qu-Ind" firstAttribute="top" secondItem="tdb-6u-uwy" secondAttribute="top" id="wZt-tC-bas"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="6"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" name="BorderColor_E0E0E0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter home name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="XEs-dp-sg8" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="735" width="325" height="70"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="70" id="sqB-kS-9i7"/>
+                        </constraints>
+                        <color key="textColor" name="PlaceholderActive"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                        <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Group home / Residential home ( Optional )"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter institute" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="nU0-Pa-PgS" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="820" width="325" height="70"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="70" id="buf-GW-gsY"/>
+                        </constraints>
+                        <color key="textColor" name="PlaceholderActive"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="16"/>
+                        <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="Institute / Facility ( Optional )"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter Your Address" textAlignment="natural" adjustsFontSizeToFit="NO" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Vbe-mx-gOW" customClass="VTUITextField" customModule="HairLines" customModuleProvider="target">
+                        <rect key="frame" x="25" y="905" width="325" height="70"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="70" id="Uuh-rg-CDB"/>
+                        </constraints>
+                        <color key="textColor" name="PlaceholderActive"/>
+                        <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                        <textInputTraits key="textInputTraits"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="titleText" value="ADDRESS"/>
+                        </userDefinedRuntimeAttributes>
+                    </textField>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cv1-QY-LY9">
+                        <rect key="frame" x="25" y="990" width="350" height="1"/>
+                        <color key="backgroundColor" red="0.8666666666666667" green="0.8666666666666667" blue="0.8666666666666667" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="BUN-hI-7Nu"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="6dj-Fq-3W7" firstAttribute="centerX" secondItem="hgx-Pv-B00" secondAttribute="centerX" constant="-10" id="0yR-5D-6e7"/>
+                    <constraint firstItem="cv1-QY-LY9" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="5DJ-3l-OeG"/>
+                    <constraint firstItem="Vbe-mx-gOW" firstAttribute="top" secondItem="nU0-Pa-PgS" secondAttribute="bottom" constant="15" id="5PW-VG-InN"/>
+                    <constraint firstItem="nGu-vt-RuV" firstAttribute="trailing" secondItem="bsh-uu-Mab" secondAttribute="trailing" id="6Ng-jK-aHm"/>
+                    <constraint firstItem="hsZ-Cc-Vcx" firstAttribute="trailing" secondItem="nGu-vt-RuV" secondAttribute="trailing" id="7hd-Om-93w"/>
+                    <constraint firstItem="XEs-dp-sg8" firstAttribute="top" secondItem="tdb-6u-uwy" secondAttribute="bottom" constant="15" id="AOp-Va-TeH"/>
+                    <constraint firstItem="TyQ-Jy-fUq" firstAttribute="trailing" secondItem="nGu-vt-RuV" secondAttribute="trailing" id="BId-uG-8WQ"/>
+                    <constraint firstItem="nU0-Pa-PgS" firstAttribute="top" secondItem="XEs-dp-sg8" secondAttribute="bottom" constant="15" id="CEu-hO-2HJ"/>
+                    <constraint firstItem="cv1-QY-LY9" firstAttribute="top" secondItem="Vbe-mx-gOW" secondAttribute="bottom" constant="15" id="DI9-bV-s3U"/>
+                    <constraint firstItem="hsZ-Cc-Vcx" firstAttribute="height" secondItem="hsP-pA-els" secondAttribute="height" id="Dek-if-Rqm"/>
+                    <constraint firstItem="bsh-uu-Mab" firstAttribute="centerY" secondItem="hsP-pA-els" secondAttribute="centerY" id="FtX-lu-Peq"/>
+                    <constraint firstAttribute="bottom" secondItem="cv1-QY-LY9" secondAttribute="bottom" constant="15" id="FwK-FM-Igk"/>
+                    <constraint firstItem="XEs-dp-sg8" firstAttribute="trailing" secondItem="tdb-6u-uwy" secondAttribute="trailing" id="FyZ-VS-pOd"/>
+                    <constraint firstItem="cwm-6Q-Jz0" firstAttribute="leading" secondItem="hsP-pA-els" secondAttribute="leading" id="HH7-V9-7km"/>
+                    <constraint firstItem="TyQ-Jy-fUq" firstAttribute="top" secondItem="nGu-vt-RuV" secondAttribute="bottom" constant="15" id="JaL-bj-I0A"/>
+                    <constraint firstItem="rwi-y7-at3" firstAttribute="leading" secondItem="6dj-Fq-3W7" secondAttribute="trailing" constant="20" id="Kc5-z3-Szp"/>
+                    <constraint firstItem="tdb-6u-uwy" firstAttribute="trailing" secondItem="TyQ-Jy-fUq" secondAttribute="trailing" id="Mv2-nS-5P4"/>
+                    <constraint firstItem="hsZ-Cc-Vcx" firstAttribute="leading" secondItem="nGu-vt-RuV" secondAttribute="leading" id="O0I-qG-c0C"/>
+                    <constraint firstItem="tdb-6u-uwy" firstAttribute="leading" secondItem="TyQ-Jy-fUq" secondAttribute="leading" id="Otq-jk-nZ7"/>
+                    <constraint firstItem="RTu-bl-ktE" firstAttribute="top" secondItem="sSd-8t-sQt" secondAttribute="top" constant="15" id="PFY-jT-lDC"/>
+                    <constraint firstItem="hsP-pA-els" firstAttribute="width" secondItem="bsh-uu-Mab" secondAttribute="width" id="Pru-dB-RxW"/>
+                    <constraint firstItem="Vbe-mx-gOW" firstAttribute="trailing" secondItem="nU0-Pa-PgS" secondAttribute="trailing" id="Shk-gS-PbQ"/>
+                    <constraint firstItem="bsh-uu-Mab" firstAttribute="leading" secondItem="hsP-pA-els" secondAttribute="trailing" constant="20" id="Tus-Xd-nm7"/>
+                    <constraint firstAttribute="trailing" secondItem="cv1-QY-LY9" secondAttribute="trailing" id="Tzn-mg-El6"/>
+                    <constraint firstItem="hsP-pA-els" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="W73-tN-qeC"/>
+                    <constraint firstItem="hgx-Pv-B00" firstAttribute="top" secondItem="sSd-8t-sQt" secondAttribute="bottom" constant="15" id="WfG-zj-0wT"/>
+                    <constraint firstItem="hsP-pA-els" firstAttribute="top" secondItem="6dj-Fq-3W7" secondAttribute="bottom" constant="20" id="Ypx-AP-uOS"/>
+                    <constraint firstItem="RTu-bl-ktE" firstAttribute="trailing" secondItem="sSd-8t-sQt" secondAttribute="trailing" constant="20" id="cqc-6w-lhQ"/>
+                    <constraint firstItem="nGu-vt-RuV" firstAttribute="top" secondItem="hsZ-Cc-Vcx" secondAttribute="bottom" constant="15" id="dIl-Xc-40a"/>
+                    <constraint firstItem="XEs-dp-sg8" firstAttribute="leading" secondItem="tdb-6u-uwy" secondAttribute="leading" id="ddv-VW-2jx"/>
+                    <constraint firstItem="cwm-6Q-Jz0" firstAttribute="top" secondItem="hsP-pA-els" secondAttribute="bottom" constant="15" id="ehs-uW-Tv9"/>
+                    <constraint firstItem="rwi-y7-at3" firstAttribute="centerY" secondItem="6dj-Fq-3W7" secondAttribute="centerY" constant="-2" id="f1x-C2-c3K"/>
+                    <constraint firstItem="cwm-6Q-Jz0" firstAttribute="trailing" secondItem="bsh-uu-Mab" secondAttribute="trailing" id="fMI-5U-XFV"/>
+                    <constraint firstItem="sSd-8t-sQt" firstAttribute="centerX" secondItem="H2p-sc-9uM" secondAttribute="centerX" id="fSb-t1-fcL"/>
+                    <constraint firstItem="bsh-uu-Mab" firstAttribute="height" secondItem="hsP-pA-els" secondAttribute="height" id="h64-Rd-D9t"/>
+                    <constraint firstAttribute="trailing" secondItem="bsh-uu-Mab" secondAttribute="trailing" constant="25" id="hwQ-U8-Zj9"/>
+                    <constraint firstItem="nGu-vt-RuV" firstAttribute="leading" secondItem="hsP-pA-els" secondAttribute="leading" id="hxf-au-8NN"/>
+                    <constraint firstItem="tdb-6u-uwy" firstAttribute="top" secondItem="TyQ-Jy-fUq" secondAttribute="bottom" constant="15" id="ifA-sh-Z0n"/>
+                    <constraint firstItem="hsZ-Cc-Vcx" firstAttribute="top" secondItem="cwm-6Q-Jz0" secondAttribute="bottom" constant="15" id="m83-84-nvp"/>
+                    <constraint firstItem="Vbe-mx-gOW" firstAttribute="leading" secondItem="nU0-Pa-PgS" secondAttribute="leading" id="nQd-Iv-T55"/>
+                    <constraint firstItem="nU0-Pa-PgS" firstAttribute="trailing" secondItem="tdb-6u-uwy" secondAttribute="trailing" id="oIH-8m-Aa6"/>
+                    <constraint firstItem="nU0-Pa-PgS" firstAttribute="leading" secondItem="tdb-6u-uwy" secondAttribute="leading" id="pHt-dH-wzV"/>
+                    <constraint firstItem="hgx-Pv-B00" firstAttribute="centerX" secondItem="sSd-8t-sQt" secondAttribute="centerX" id="q0q-6K-LVr"/>
+                    <constraint firstItem="sSd-8t-sQt" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="35" id="rim-ac-0WH"/>
+                    <constraint firstItem="nGu-vt-RuV" firstAttribute="height" secondItem="hsP-pA-els" secondAttribute="height" id="v9h-Ks-Crd"/>
+                    <constraint firstItem="6dj-Fq-3W7" firstAttribute="top" secondItem="hgx-Pv-B00" secondAttribute="bottom" constant="5" id="wWw-Pq-igg"/>
+                    <constraint firstItem="TyQ-Jy-fUq" firstAttribute="leading" secondItem="nGu-vt-RuV" secondAttribute="leading" id="xcc-U9-Aiq"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="averageRating" destination="rwi-y7-at3" id="Ab3-Bb-ynY"/>
+                <outlet property="dateOfBirthTextField" destination="MXI-JO-qyi" id="qTv-5m-Abz"/>
+                <outlet property="disabilityTextField" destination="TyQ-Jy-fUq" id="bTP-qz-f1z"/>
+                <outlet property="emailTextField" destination="nGu-vt-RuV" id="P3H-KP-5V2"/>
+                <outlet property="firstNameTextField" destination="hsP-pA-els" id="Geh-TT-cZw"/>
+                <outlet property="genderTextField" destination="L6j-cA-zKb" id="XtW-Ou-hU2"/>
+                <outlet property="instituteNameTextField" destination="nU0-Pa-PgS" id="mJF-ib-HZk"/>
+                <outlet property="lastNameTextField" destination="bsh-uu-Mab" id="xhW-U3-OIi"/>
+                <outlet property="passwordTextField" destination="RoB-Qu-Ind" id="jYp-Yk-KoB"/>
+                <outlet property="passwordView" destination="tdb-6u-uwy" id="ABn-Hw-sgY"/>
+                <outlet property="permanentAddressTextField" destination="Vbe-mx-gOW" id="JI3-Xa-nWY"/>
+                <outlet property="phoneNumberTextField" destination="hsZ-Cc-Vcx" id="WI8-wb-y8F"/>
+                <outlet property="profileImageButton" destination="RTu-bl-ktE" id="chj-fb-hBN"/>
+                <outlet property="profileImageView" destination="sSd-8t-sQt" id="TRP-vG-OVY"/>
+                <outlet property="ratingView" destination="6dj-Fq-3W7" id="6ML-rp-5YV"/>
+                <outlet property="residanceNameTextField" destination="XEs-dp-sg8" id="yEg-j6-fu3"/>
+            </connections>
+            <point key="canvasLocation" x="223.19999999999999" y="402.99850074962524"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="L6j-cA-zKb">
+            <size key="intrinsicContentSize" width="63" height="34"/>
+        </designable>
+        <designable name="MXI-JO-qyi">
+            <size key="intrinsicContentSize" width="110" height="34"/>
+        </designable>
+        <designable name="RoB-Qu-Ind">
+            <size key="intrinsicContentSize" width="131" height="20.5"/>
+        </designable>
+        <designable name="TyQ-Jy-fUq">
+            <size key="intrinsicContentSize" width="64.5" height="34"/>
+        </designable>
+        <designable name="Vbe-mx-gOW">
+            <size key="intrinsicContentSize" width="159.5" height="34"/>
+        </designable>
+        <designable name="XEs-dp-sg8">
+            <size key="intrinsicContentSize" width="155" height="34"/>
+        </designable>
+        <designable name="bsh-uu-Mab">
+            <size key="intrinsicContentSize" width="81" height="34"/>
+        </designable>
+        <designable name="hsP-pA-els">
+            <size key="intrinsicContentSize" width="83.5" height="34"/>
+        </designable>
+        <designable name="hsZ-Cc-Vcx">
+            <size key="intrinsicContentSize" width="139" height="34"/>
+        </designable>
+        <designable name="nGu-vt-RuV">
+            <size key="intrinsicContentSize" width="146" height="34"/>
+        </designable>
+        <designable name="nU0-Pa-PgS">
+            <size key="intrinsicContentSize" width="127" height="34"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="icon_default_image_full" width="130" height="130"/>
+        <image name="icon_rating" width="14" height="14"/>
+        <image name="icon_rating_inactive" width="14" height="14"/>
+        <image name="icon_upload_photo" width="40" height="40"/>
+        <namedColor name="BorderColor_E0E0E0">
+            <color red="0.32899999618530273" green="0.32400000095367432" blue="0.4779999852180481" alpha="0.33000001311302185" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Description Text Dark Color">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Description Text Light Color">
+            <color red="0.57647058823529407" green="0.58039215686274515" blue="0.63137254901960782" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="PlaceholderActive">
+            <color red="0.25098039215686274" green="0.27058823529411763" blue="0.32156862745098042" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Star Empty Color">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Star Filled Color">
+            <color red="0.99607843137254903" green="0.84313725490196079" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

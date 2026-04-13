@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Proxima Nova Bold.ttf">
+            <string>ProximaNova-Bold</string>
+        </array>
+        <array key="Proxima Nova Semibold.ttf">
+            <string>ProximaNova-Semibold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleAspectFit" id="gTV-IL-0wX" customClass="CategoryCollectionViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="470" height="159"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="470" height="159"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="g7s-y5-MIf">
+                        <rect key="frame" x="8" y="8" width="454" height="143"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="u97-tn-3UQ">
+                                <rect key="frame" x="0.0" y="0.0" width="454" height="143"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icon_personal_trainer" translatesAutoresizingMaskIntoConstraints="NO" id="rWo-60-CTs">
+                                        <rect key="frame" x="21" y="21.5" width="100" height="100"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="100" id="Nzx-pW-CGb"/>
+                                            <constraint firstAttribute="width" secondItem="rWo-60-CTs" secondAttribute="height" multiplier="1:1" id="xkQ-KR-Xfd"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="boolean" keyPath="isCirculer" value="NO"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </imageView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="GC8-HU-fCb">
+                                        <rect key="frame" x="145" y="35" width="299" height="62"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" verticalCompressionResistancePriority="751" text="Electrician" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="9" adjustsLetterSpacingToFitWidth="YES" translatesAutoresizingMaskIntoConstraints="NO" id="G99-EX-gjP">
+                                                <rect key="frame" x="0.0" y="0.0" width="299" height="19"/>
+                                                <fontDescription key="fontDescription" name="ProximaNova-Bold" family="Proxima Nova" pointSize="16"/>
+                                                <color key="textColor" name="TitlesHeading"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="lorem ipsum dolor color volor gipsum folor cipcum" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ddI-j0-urV">
+                                                <rect key="frame" x="0.0" y="29" width="299" height="33"/>
+                                                <fontDescription key="fontDescription" name="ProximaNova-Semibold" family="Proxima Nova" pointSize="14"/>
+                                                <color key="textColor" name="DescriptionTextLight"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" name="Card Color"/>
+                                <constraints>
+                                    <constraint firstItem="rWo-60-CTs" firstAttribute="leading" secondItem="u97-tn-3UQ" secondAttribute="leading" constant="21" id="0Pq-dw-pPh"/>
+                                    <constraint firstItem="GC8-HU-fCb" firstAttribute="leading" secondItem="rWo-60-CTs" secondAttribute="trailing" constant="24" id="0af-JO-2gy"/>
+                                    <constraint firstItem="rWo-60-CTs" firstAttribute="centerY" secondItem="u97-tn-3UQ" secondAttribute="centerY" id="9xW-vM-bWf"/>
+                                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="GC8-HU-fCb" secondAttribute="bottom" constant="30" id="paN-xi-CjV"/>
+                                    <constraint firstAttribute="trailing" secondItem="GC8-HU-fCb" secondAttribute="trailing" constant="10" id="sI7-zp-JhD"/>
+                                    <constraint firstItem="GC8-HU-fCb" firstAttribute="top" secondItem="u97-tn-3UQ" secondAttribute="top" constant="35" id="sXX-2a-vgi"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" name="Bg Color"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="u97-tn-3UQ" secondAttribute="bottom" id="1Yc-he-u7L"/>
+                            <constraint firstItem="u97-tn-3UQ" firstAttribute="top" secondItem="g7s-y5-MIf" secondAttribute="top" id="3rF-1h-nel"/>
+                            <constraint firstAttribute="trailing" secondItem="u97-tn-3UQ" secondAttribute="trailing" id="KaF-eL-iwT"/>
+                            <constraint firstItem="u97-tn-3UQ" firstAttribute="leading" secondItem="g7s-y5-MIf" secondAttribute="leading" id="zeN-As-NHm"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" name="Description Text Light"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="g7s-y5-MIf" secondAttribute="bottom" constant="8" id="Ga8-8G-6hc"/>
+                <constraint firstItem="g7s-y5-MIf" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="MPH-UR-oM1"/>
+                <constraint firstItem="g7s-y5-MIf" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="8" id="SV2-MI-4I1"/>
+                <constraint firstAttribute="trailing" secondItem="g7s-y5-MIf" secondAttribute="trailing" constant="8" id="fh4-if-pcf"/>
+            </constraints>
+            <size key="customSize" width="470" height="159"/>
+            <connections>
+                <outlet property="cardView" destination="u97-tn-3UQ" id="WJF-K3-fFh"/>
+                <outlet property="categoryImageView" destination="rWo-60-CTs" id="YNx-Jh-DcP"/>
+                <outlet property="categoryLabel" destination="G99-EX-gjP" id="nsa-VY-zAk"/>
+                <outlet property="categorySubTitleLabel" destination="ddI-j0-urV" id="rNt-wX-aMC"/>
+            </connections>
+            <point key="canvasLocation" x="161.59999999999999" y="39.130434782608695"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="icon_personal_trainer" width="124" height="92"/>
+        <namedColor name="Bg Color">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Card Color">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Description Text Light">
+            <color red="0.63529411764705879" green="0.63529411764705879" blue="0.68627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DescriptionTextLight">
+            <color red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="TitlesHeading">
+            <color red="0.0" green="0.090000003576278687" blue="0.10199999809265137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

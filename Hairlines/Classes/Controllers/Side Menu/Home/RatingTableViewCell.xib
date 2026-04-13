@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="uber_move_m.TTF">
+            <string>UberMove-Medium</string>
+        </array>
+        <array key="uber_move_r.TTF">
+            <string>UberMove-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="92" id="KGk-i7-Jjw" customClass="RatingTableViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="455" height="88"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="455" height="88"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HpH-5D-IM5">
+                        <rect key="frame" x="0.0" y="0.0" width="455" height="88"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="88" id="0Kp-XU-SiB"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="5.0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="X3j-ns-mFV">
+                        <rect key="frame" x="418" y="8" width="17" height="14"/>
+                        <fontDescription key="fontDescription" name="UberMove-Regular" family="Uber Move" pointSize="12"/>
+                        <color key="textColor" name="DescriptionTextDark"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rating" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2pm-84-tok">
+                        <rect key="frame" x="20" y="8" width="40.5" height="17"/>
+                        <fontDescription key="fontDescription" name="UberMove-Medium" family="Uber Move" pointSize="14"/>
+                        <color key="textColor" name="TitleColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <slider hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" minimumValueImage="slider_thumb" maximumValueImage="slider_thumb" translatesAutoresizingMaskIntoConstraints="NO" id="czj-eI-Br9">
+                        <rect key="frame" x="18" y="57" width="419" height="32"/>
+                        <color key="tintColor" name="ButtonPrimaryColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="31" id="2uo-i6-j4h"/>
+                        </constraints>
+                        <color key="thumbTintColor" name="ButtonPrimaryColor"/>
+                    </slider>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="T4Z-eS-HWs" customClass="MultiSlider" customModule="MultiSlider">
+                        <rect key="frame" x="20" y="57" width="415" height="31"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="tintColor" name="YellowColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="31" id="chX-4Y-7gt"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="minimumValue">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="maximumValue">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="thumbCount">
+                                <integer key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isVertical" value="NO"/>
+                            <userDefinedRuntimeAttribute type="number" keyPath="trackWidth">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="hasRoundTrackEnds" value="YES"/>
+                            <userDefinedRuntimeAttribute type="color" keyPath="outerTrackColor">
+                                <color key="value" name="ButtonPrimaryColor"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="showsThumbImageShadow" value="NO"/>
+                            <userDefinedRuntimeAttribute type="number" keyPath="snapStepSize">
+                                <real key="value" value="0.5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="image" keyPath="thumbImage" value="slider_thumb"/>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isValueLabelRelative" value="NO"/>
+                            <userDefinedRuntimeAttribute type="color" keyPath="valueLabelColor">
+                                <color key="value" red="0.49803921568627452" green="0.51372549019607838" blue="0.56862745098039214" alpha="1" colorSpace="calibratedRGB"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="T4Z-eS-HWs" secondAttribute="trailing" constant="20" id="AlY-1L-8yH"/>
+                    <constraint firstItem="2pm-84-tok" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="AwP-8X-6cp"/>
+                    <constraint firstAttribute="bottom" secondItem="czj-eI-Br9" secondAttribute="bottom" id="H10-g5-TXN"/>
+                    <constraint firstItem="HpH-5D-IM5" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="KGJ-CP-Iav"/>
+                    <constraint firstAttribute="bottom" secondItem="HpH-5D-IM5" secondAttribute="bottom" id="Svk-VX-swJ"/>
+                    <constraint firstItem="2pm-84-tok" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="XAi-pD-We5"/>
+                    <constraint firstItem="HpH-5D-IM5" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="mKz-FH-2fB"/>
+                    <constraint firstAttribute="trailing" secondItem="X3j-ns-mFV" secondAttribute="trailing" constant="20" id="nE2-ua-LmR"/>
+                    <constraint firstAttribute="trailing" secondItem="HpH-5D-IM5" secondAttribute="trailing" id="nPd-hE-FfI"/>
+                    <constraint firstAttribute="bottom" secondItem="T4Z-eS-HWs" secondAttribute="bottom" id="o5U-7r-2xm"/>
+                    <constraint firstItem="X3j-ns-mFV" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="p3L-1H-tdT"/>
+                    <constraint firstItem="czj-eI-Br9" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="pps-wx-KI3"/>
+                    <constraint firstAttribute="trailing" secondItem="czj-eI-Br9" secondAttribute="trailing" constant="20" id="xnF-vB-6Ib"/>
+                    <constraint firstItem="T4Z-eS-HWs" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="ysl-RA-V4Z"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="ageRangeLabel" destination="X3j-ns-mFV" id="2Ys-AR-UdU"/>
+                <outlet property="ageTextLabel" destination="2pm-84-tok" id="wd3-kb-pcV"/>
+                <outlet property="rangeSliderSlider" destination="T4Z-eS-HWs" id="Qja-kq-pqs"/>
+            </connections>
+            <point key="canvasLocation" x="200.72463768115944" y="-2.34375"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="slider_thumb" width="20" height="20"/>
+        <namedColor name="ButtonPrimaryColor">
+            <color red="0.13333333333333333" green="0.17647058823529413" blue="0.38823529411764707" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DescriptionTextDark">
+            <color red="0.50196078431372548" green="0.50196078431372548" blue="0.50196078431372548" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="TitleColor">
+            <color red="0.25098039215686274" green="0.27058823529411763" blue="0.32549019607843138" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="YellowColor">
+            <color red="0.32899999618530273" green="0.32400000095367432" blue="0.4779999852180481" alpha="0.33000001311302185" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

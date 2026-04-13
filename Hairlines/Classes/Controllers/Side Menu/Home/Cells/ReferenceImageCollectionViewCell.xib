@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="aX9-K7-xt7" customClass="ReferenceImageCollectionViewCell" customModule="HairLines" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="418" height="427"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="418" height="427"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yHS-Q9-Sei">
+                        <rect key="frame" x="0.0" y="0.0" width="418" height="427"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="igG-SE-NPm">
+                                <rect key="frame" x="0.0" y="0.0" width="418" height="427"/>
+                            </imageView>
+                            <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="GradientLayer" translatesAutoresizingMaskIntoConstraints="NO" id="fK1-hx-Oow">
+                                <rect key="frame" x="0.0" y="0.0" width="418" height="427"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="igG-SE-NPm" firstAttribute="top" secondItem="yHS-Q9-Sei" secondAttribute="top" id="7SU-xs-g2K"/>
+                            <constraint firstItem="fK1-hx-Oow" firstAttribute="leading" secondItem="yHS-Q9-Sei" secondAttribute="leading" id="CgB-13-iIs"/>
+                            <constraint firstAttribute="bottom" secondItem="fK1-hx-Oow" secondAttribute="bottom" id="IjM-UM-SCu"/>
+                            <constraint firstItem="igG-SE-NPm" firstAttribute="leading" secondItem="yHS-Q9-Sei" secondAttribute="leading" id="Lnc-9e-7iU"/>
+                            <constraint firstItem="fK1-hx-Oow" firstAttribute="top" secondItem="yHS-Q9-Sei" secondAttribute="top" id="M7D-3Y-a2d"/>
+                            <constraint firstAttribute="trailing" secondItem="fK1-hx-Oow" secondAttribute="trailing" id="QXx-iK-bOB"/>
+                            <constraint firstAttribute="trailing" secondItem="igG-SE-NPm" secondAttribute="trailing" id="cYv-Fa-wSz"/>
+                            <constraint firstAttribute="bottom" secondItem="igG-SE-NPm" secondAttribute="bottom" id="cmd-q9-Ijh"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="Bta-xJ-gx2"/>
+            <constraints>
+                <constraint firstItem="yHS-Q9-Sei" firstAttribute="leading" secondItem="aX9-K7-xt7" secondAttribute="leading" id="Rdi-Y8-KUT"/>
+                <constraint firstAttribute="trailing" secondItem="yHS-Q9-Sei" secondAttribute="trailing" id="fCL-lp-Nht"/>
+                <constraint firstItem="yHS-Q9-Sei" firstAttribute="top" secondItem="aX9-K7-xt7" secondAttribute="top" id="gei-Xq-j4X"/>
+                <constraint firstAttribute="bottom" secondItem="yHS-Q9-Sei" secondAttribute="bottom" id="mT4-hk-Nzj"/>
+            </constraints>
+            <size key="customSize" width="418" height="427"/>
+            <connections>
+                <outlet property="mainView" destination="yHS-Q9-Sei" id="Adc-yR-Dbb"/>
+                <outlet property="subServiceImageView" destination="igG-SE-NPm" id="w4e-bu-njn"/>
+            </connections>
+            <point key="canvasLocation" x="108.69565217391305" y="279.57589285714283"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="GradientLayer" width="16" height="16"/>
+    </resources>
+</document>
